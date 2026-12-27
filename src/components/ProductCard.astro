@@ -1,0 +1,56 @@
+---
+// Cartão de produto: foto (abre ampliada), selo de condição, categoria,
+// nome, observação opcional, preço e botão de WhatsApp com mensagem pronta.
+import type { Product } from "../data/products";
+
+interface Props {
+  product: Product;
+  categoryName: string;
+  index: number;
+}
+
+const { product, categoryName, index } = Astro.props;
+const priceText = `R$ ${product.price.toLocaleString("pt-BR")}`;
+const isNew = product.condition === "Novo";
+const waText = `Olá, Giltech! Vim pelo site e tenho interesse neste produto: ${product.name} (${priceText}). Ainda está disponível?`;
+const waHref = `https://wa.me/5535988230867?text=${encodeURIComponent(waText)}`;
+---
+
+<article
+  class="card"
+  data-id={product.id}
+  data-cat={product.category}
+  data-price={product.price}
+  data-name={product.name.toLowerCase()}
+  data-featured={product.featured ? "1" : "0"}
+  data-index={index}
+>
+  <button
+    type="button"
+    class="card-photo"
+    data-lightbox={product.id}
+    aria-label={`Ampliar foto de ${product.name}`}
+  >
+    <img
+      src={product.image}
+      alt={product.name}
+      loading="lazy"
+      width="403"
+      height="403"
+    />
+  </button>
+  <div class="card-body">
+    <div class="card-tags">
+      <span class={`badge ${isNew ? "badge-new" : "badge-used"}`}>
+        {product.condition}
+      </span>
+      <span class="card-cat">{categoryName}</span>
+    </div>
+    <h3 class="card-name">{product.name}</h3>
+    {product.note && <p class="card-note">{product.note}</p>}
+    <p class="card-price">{priceText}</p>
+    <a class="btn btn-whats" href={waHref} target="_blank" rel="noopener">
+      Pedir no WhatsApp
+    </a>
+  </div>
+</article>

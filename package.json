@@ -1,0 +1,1 @@
+{"dependencies":{"astro":"^7.5.3"},"description":"Site da Giltech Informática — catálogo de peças e PCs gamer em Varginha, MG. Gerado em Astro, pronto para GitHub + Cloudflare Pages.","name":"giltech-informatica-site","private":true,"scripts":{"build":"astro build","dev":"astro dev","preview":"astro preview"},"type":"module","version":"1.0.0"}
