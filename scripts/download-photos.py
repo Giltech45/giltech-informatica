@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Baixa as fotos dos 185 produtos (URLs do Facebook Marketplace) e
+"""Baixa as fotos dos produtos (URLs do Facebook Marketplace) e
 converte para WebP em public/fotos/<id>.webp (qualidade 80)."""
 import json, glob, os, subprocess, sys
 from PIL import Image
@@ -45,6 +45,6 @@ for p in prods:
         total_bytes += os.path.getsize(dst)
     except Exception as e:
         fail.append((p["id"], str(e)[:100]))
-print(f"fotos prontas: {ok}/185, total {total_bytes/1024/1024:.2f} MB")
+print(f"fotos prontas: {ok}/{len(prods)}, total {total_bytes/1024/1024:.2f} MB")
 print("falhas:", fail)
-sys.exit(0 if ok == 185 else 1)
+sys.exit(0 if ok == len(prods) else 1)
