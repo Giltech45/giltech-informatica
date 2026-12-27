@@ -147,7 +147,7 @@ const waRyzen5 =
 
       /* ---------- grade de produtos ---------- */
       .grid {
-        display: grid; gap: 16px;
+        display: grid; gap: 28px;
         grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
       }
       .card {
@@ -155,9 +155,9 @@ const waRyzen5 =
         border-radius: var(--radius); overflow: hidden;
         display: flex; flex-direction: column;
       }
-      .card-photo { padding: 0; border: 0; background: #0a0f24; cursor: zoom-in; }
+      .card-photo { padding: 10px; border: 0; background: #0a0f24; cursor: zoom-in; }
       .card-photo img {
-        width: 100%; aspect-ratio: 1; object-fit: cover;
+        width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 8px;
       }
       .card-body { padding: 14px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
       .card-tags { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
