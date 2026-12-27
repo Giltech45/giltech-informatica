@@ -4,7 +4,6 @@ import { CATS, type Product } from "../data/products";
 import ProductCard from "../components/ProductCard.astro";
 
 const products = productsData as Product[];
-const featured = products.filter((p) => p.featured);
 const counts: Record<string, number> = {};
 for (const p of products) counts[p.category] = (counts[p.category] ?? 0) + 1;
 
@@ -143,7 +142,7 @@ const waRyzen5 =
       section h2 { margin: 0 0 6px; font-size: 1.6rem; color: #fff; }
       section h2 em { font-style: normal; color: var(--gold-2); }
       .sub { color: var(--muted); margin: 0 0 22px; }
-      #destaques, #pc-gamer { background: var(--navy-2); }
+      #pc-gamer { background: var(--navy-2); }
 
       /* ---------- grade de produtos ---------- */
       .grid {
@@ -286,7 +285,6 @@ const waRyzen5 =
           <span>Informática · Varginha MG</span>
         </a>
         <nav class="topnav" aria-label="Navegação principal">
-          <a href="#destaques">Destaques</a>
           <a href="#pc-gamer">PC Gamer</a>
           <a href="#catalogo">Catálogo</a>
           <a href="#como-comprar">Como comprar</a>
@@ -327,21 +325,6 @@ const waRyzen5 =
                 <li>Pagamento no pix, dinheiro ou cartão de crédito (com acréscimo).</li>
               </ol>
             </aside>
-          </div>
-        </div>
-      </section>
-
-      <section id="destaques">
-        <div class="wrap">
-          <h2>Destaques da loja</h2>
-          <p class="sub">
-            Os itens mais procurados do estoque, com foto e preço. Toque na foto para ampliar
-            ou peça direto pelo WhatsApp.
-          </p>
-          <div class="grid">
-            {featured.map((p, i) => (
-              <ProductCard product={p} categoryName={CATS[p.category]} index={products.indexOf(p)} />
-            ))}
           </div>
         </div>
       </section>
@@ -393,7 +376,7 @@ const waRyzen5 =
             />
             <label for="sort">Ordenar</label>
             <select id="sort" aria-label="Ordenar produtos">
-              <option value="featured">Destaques primeiro</option>
+              <option value="default">Ordem do catálogo</option>
               <option value="price-asc">Menor preço</option>
               <option value="price-desc">Maior preço</option>
               <option value="name">Nome (A–Z)</option>
@@ -525,9 +508,8 @@ const waRyzen5 =
           if (mode === "price-asc") return +a.dataset.price - +b.dataset.price;
           if (mode === "price-desc") return +b.dataset.price - +a.dataset.price;
           if (mode === "name") return a.dataset.name.localeCompare(b.dataset.name, "pt-BR");
-          // destaques primeiro, depois a ordem original
-          const fa = +b.dataset.featured - +a.dataset.featured;
-          return fa !== 0 ? fa : +a.dataset.index - +b.dataset.index;
+          // ordem do catálogo
+          return +a.dataset.index - +b.dataset.index;
         });
         for (const card of sorted) grid.appendChild(card);
         const catLabel = activeCat === "all" ? "no catálogo" : "em " + document.querySelector(`.filter-btn[data-cat="${activeCat}"]`).textContent.replace(/ \(\d+\)$/, "");
