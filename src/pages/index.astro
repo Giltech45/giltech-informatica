@@ -147,7 +147,7 @@ const waRyzen5 =
 
       /* ---------- grade de produtos ---------- */
       .grid {
-        display: grid; gap: 28px;
+        display: grid; gap: 44px;
         grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
       }
       .card {
@@ -155,9 +155,9 @@ const waRyzen5 =
         border-radius: var(--radius); overflow: hidden;
         display: flex; flex-direction: column;
       }
-      .card-photo { padding: 10px; border: 0; background: #0a0f24; cursor: zoom-in; }
+      .card-photo { padding: 16px; border: 0; background: #0a0f24; cursor: zoom-in; }
       .card-photo img {
-        width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 8px;
+        width: 100%; aspect-ratio: 1; object-fit: contain; border-radius: 8px;
       }
       .card-body { padding: 14px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
       .card-tags { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
@@ -167,10 +167,6 @@ const waRyzen5 =
       }
       .badge-new { background: #14532d; color: #86efac; }
       .badge-used { background: #451a03; color: #fcd34d; }
-      .card-cat {
-        font-size: 0.72rem; font-weight: 700; letter-spacing: 0.06em;
-        text-transform: uppercase; color: var(--gold-soft);
-      }
       .card-name { margin: 0; font-size: 0.98rem; line-height: 1.35; color: #fff; }
       .card-note { margin: 0; font-size: 0.86rem; color: var(--amber); font-weight: 600; }
       .card-price {
@@ -489,7 +485,6 @@ const waRyzen5 =
         <div class="lightbox-body">
           <div class="card-tags">
             <span class="badge badge-new" id="lightbox-badge">Novo</span>
-            <span class="card-cat" id="lightbox-cat"></span>
           </div>
           <h3 class="card-name" id="lightbox-name" style="margin-top:8px"></h3>
           <p class="card-note" id="lightbox-note" style="display:none"></p>
@@ -558,7 +553,6 @@ const waRyzen5 =
       const lightbox = document.getElementById("lightbox");
       const lbImg = document.getElementById("lightbox-img");
       const lbName = document.getElementById("lightbox-name");
-      const lbCat = document.getElementById("lightbox-cat");
       const lbBadge = document.getElementById("lightbox-badge");
       const lbNote = document.getElementById("lightbox-note");
       const lbPrice = document.getElementById("lightbox-price");
@@ -571,13 +565,11 @@ const waRyzen5 =
         const img = card.querySelector(".card-photo img");
         const name = card.querySelector(".card-name").textContent;
         const price = card.querySelector(".card-price").textContent;
-        const cat = card.querySelector(".card-cat").textContent;
         const badge = card.querySelector(".badge");
         const noteEl = card.querySelector(".card-note");
         lbImg.src = img.src;
         lbImg.alt = name;
         lbName.textContent = name;
-        lbCat.textContent = cat;
         lbBadge.textContent = badge.textContent;
         lbBadge.className = "badge " + (badge.classList.contains("badge-new") ? "badge-new" : "badge-used");
         if (noteEl) {
