@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Prepara o catálogo do site Astro a partir de ~/workspace/giltech/catalog/.
 
-- Carrega products.json (192 listings) + image_url de pages/page-*.json.
-- Consolida 7 pares de duplicatas do mesmo produto -> 185 itens.
+- Carrega products.json + image_url de pages/page-*.json.
+- Consolida pares de duplicatas do mesmo produto.
 - Sanitiza títulos (remove 'pronta-entrega' e variações).
 - Atribui uma das 8 categorias do site atual.
 - Grava src/data/products.json: id, name, price (reais int), category,
@@ -158,14 +158,16 @@ def main():
     by_title = {p["title"]: p for p in prods}
     drop, rename = set(), {}
     for keep_t, drop_t, new_name in MERGE_PAIRS:
-        assert keep_t in by_title, keep_t
-        assert drop_t in by_title, drop_t
+        if keep_t not in by_title or drop_t not in by_title:
+            print("AVISO: par de merge ignorado (título fora do catálogo):",
+                  keep_t, "|", drop_t)
+            continue
         assert by_title[keep_t]["price_cents"] == by_title[drop_t]["price_cents"], (keep_t, drop_t)
         drop.add(by_title[drop_t]["id"])
         rename[by_title[keep_t]["id"]] = new_name or keep_t
     kept = [p for p in prods if p["id"] not in drop]
     print("total após merges:", len(kept))
-    assert len(kept) == 185, len(kept)
+    assert len(kept) > 0, "catálogo vazio após merges"
 
     out, counts = [], {}
     missing_img = []
@@ -195,8 +197,9 @@ def main():
     bad = {k: (counts.get(k, 0), v) for k, v in TARGETS.items()
            if counts.get(k, 0) != v}
     if bad:
-        print("DIVERGENTES:", bad)
-        sys.exit(1)
+        # Aviso apenas: as contagens mudam quando produtos entram/saem
+        # do Marketplace; não bloqueiam a atualização do site.
+        print("DIVERGENTES (só aviso):", bad)
     print("sem imagem:", missing_img)
     print("destaques:", sum(1 for i in out if i["featured"]))
     os.makedirs(os.path.dirname(OUT), exist_ok=True)

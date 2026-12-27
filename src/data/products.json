@@ -172,141 +172,6 @@
   "featured": false
  },
  {
-  "id": "2092165408048578",
-  "name": "Máquina de Cortar Cabelo e Barba QUEIMA DE ESTOQUE!",
-  "price": 16,
-  "category": "other",
-  "condition": "Novo",
-  "image": "/fotos/2092165408048578.webp",
-  "featured": false
- },
- {
-  "id": "1917596799201787",
-  "name": "Pilha Alcalina de 12v e 23a Unidade para Controle de Portão Eletrônico",
-  "price": 5,
-  "category": "power",
-  "condition": "Novo",
-  "image": "/fotos/1917596799201787.webp",
-  "featured": false
- },
- {
-  "id": "1583771120209144",
-  "name": "Pilha Alcalina Elgin AAA 4 Unidades Alta Durabilidade",
-  "price": 15,
-  "category": "power",
-  "condition": "Novo",
-  "image": "/fotos/1583771120209144.webp",
-  "featured": false
- },
- {
-  "id": "2036113207091290",
-  "name": "Cabo HDMI Flat 1 metro Marca PIX",
-  "price": 22,
-  "category": "cables",
-  "condition": "Novo",
-  "image": "/fotos/2036113207091290.webp",
-  "featured": false
- },
- {
-  "id": "1715764556300670",
-  "name": "Cooler para Processador Intel e AMD RGB Fan de 120mm Usado, mas funcionando e com Garantia",
-  "price": 85,
-  "category": "cooling",
-  "condition": "Novo",
-  "image": "/fotos/1715764556300670.webp",
-  "featured": false
- },
- {
-  "id": "27249581964715862",
-  "name": "Adaptador Wi-Fi Dual Band e Bluetooth 4.2 para PC ou Notebook FENVI",
-  "price": 79,
-  "category": "cables",
-  "condition": "Novo",
-  "image": "/fotos/27249581964715862.webp",
-  "featured": false
- },
- {
-  "id": "2014795505675036",
-  "name": "Pendrive KODAK de Metal 64gb Super Resistente!",
-  "price": 58,
-  "category": "storage",
-  "condition": "Novo",
-  "image": "/fotos/2014795505675036.webp",
-  "featured": false
- },
- {
-  "id": "2329586884461716",
-  "name": "HUB USB 3.0 com 7 USBs",
-  "price": 49,
-  "category": "cables",
-  "condition": "Novo",
-  "image": "/fotos/2329586884461716.webp",
-  "featured": false
- },
- {
-  "id": "2052861086115953",
-  "name": "Conversor de HDMI para VGA com Entrada P2 + Cabo de Áudio P2",
-  "price": 39,
-  "category": "cables",
-  "condition": "Novo",
-  "image": "/fotos/2052861086115953.webp",
-  "featured": false
- },
- {
-  "id": "1111227491399806",
-  "name": "BATERIA 3V CR2025",
-  "price": 5,
-  "category": "power",
-  "condition": "Novo",
-  "image": "/fotos/1111227491399806.webp",
-  "featured": false
- },
- {
-  "id": "834263369775327",
-  "name": "Cabo USB Para Carregador ou Transferência de Dados",
-  "price": 20,
-  "category": "cables",
-  "condition": "Novo",
-  "image": "/fotos/834263369775327.webp",
-  "featured": false
- },
- {
-  "id": "1714419816915296",
-  "name": "Case USB 3.0 para HD ou SSD 2,5\"",
-  "price": 35,
-  "category": "storage",
-  "condition": "Novo",
-  "image": "/fotos/1714419816915296.webp",
-  "featured": false
- },
- {
-  "id": "1797659178324708",
-  "name": "Processador Intel Core 2 Duo E4600 LGA 775",
-  "price": 25,
-  "category": "cpu",
-  "condition": "Usado – condição razoável",
-  "image": "/fotos/1797659178324708.webp",
-  "featured": false
- },
- {
-  "id": "920675710638992",
-  "name": "Case USB 2.0 barato para HD de notebook ou SSD",
-  "price": 25,
-  "category": "storage",
-  "condition": "Novo",
-  "image": "/fotos/920675710638992.webp",
-  "featured": false
- },
- {
-  "id": "1559471125953278",
-  "name": "BATERIA 3V CR2032",
-  "price": 5,
-  "category": "power",
-  "condition": "Novo",
-  "image": "/fotos/1559471125953278.webp",
-  "featured": false
- },
- {
   "id": "1543597957792534",
   "name": "Pendrive Lexar 128gb Novo e Lacrado com Taxa de Transferência até 150mb/s Super Rápido! Varginha-MG",
   "price": 108,
@@ -682,24 +547,6 @@
   "category": "gamer",
   "condition": "Novo",
   "image": "/fotos/27660014793698816.webp",
-  "featured": false
- },
- {
-  "id": "2147136459168655",
-  "name": "Combo com 11 Livros de Teologia Latina Di Nelson",
-  "price": 649,
-  "category": "other",
-  "condition": "Novo",
-  "image": "/fotos/2147136459168655.webp",
-  "featured": false
- },
- {
-  "id": "1048996797494483",
-  "name": "Livro A Quarta Dimensão David Yonggi Cho",
-  "price": 29,
-  "category": "other",
-  "condition": "Novo",
-  "image": "/fotos/1048996797494483.webp",
   "featured": false
  },
  {
@@ -1663,6 +1510,141 @@
   "category": "gamer",
   "condition": "Novo",
   "image": "/fotos/3557764127733006.webp",
+  "featured": false
+ },
+ {
+  "id": "2092165408048578",
+  "name": "Máquina de Cortar Cabelo e Barba QUEIMA DE ESTOQUE!",
+  "price": 16,
+  "category": "other",
+  "condition": "Novo",
+  "image": "/fotos/2092165408048578.webp",
+  "featured": false
+ },
+ {
+  "id": "1917596799201787",
+  "name": "Pilha Alcalina de 12v e 23a Unidade para Controle de Portão Eletrônico",
+  "price": 5,
+  "category": "power",
+  "condition": "Novo",
+  "image": "/fotos/1917596799201787.webp",
+  "featured": false
+ },
+ {
+  "id": "1583771120209144",
+  "name": "Pilha Alcalina Elgin AAA 4 Unidades Alta Durabilidade",
+  "price": 15,
+  "category": "power",
+  "condition": "Novo",
+  "image": "/fotos/1583771120209144.webp",
+  "featured": false
+ },
+ {
+  "id": "2036113207091290",
+  "name": "Cabo HDMI Flat 1 metro Marca PIX",
+  "price": 22,
+  "category": "cables",
+  "condition": "Novo",
+  "image": "/fotos/2036113207091290.webp",
+  "featured": false
+ },
+ {
+  "id": "1715764556300670",
+  "name": "Cooler para Processador Intel e AMD RGB Fan de 120mm Usado, mas funcionando e com Garantia",
+  "price": 85,
+  "category": "cooling",
+  "condition": "Novo",
+  "image": "/fotos/1715764556300670.webp",
+  "featured": false
+ },
+ {
+  "id": "27249581964715862",
+  "name": "Adaptador Wi-Fi Dual Band e Bluetooth 4.2 para PC ou Notebook FENVI",
+  "price": 79,
+  "category": "cables",
+  "condition": "Novo",
+  "image": "/fotos/27249581964715862.webp",
+  "featured": false
+ },
+ {
+  "id": "2014795505675036",
+  "name": "Pendrive KODAK de Metal 64gb Super Resistente!",
+  "price": 58,
+  "category": "storage",
+  "condition": "Novo",
+  "image": "/fotos/2014795505675036.webp",
+  "featured": false
+ },
+ {
+  "id": "2329586884461716",
+  "name": "HUB USB 3.0 com 7 USBs",
+  "price": 49,
+  "category": "cables",
+  "condition": "Novo",
+  "image": "/fotos/2329586884461716.webp",
+  "featured": false
+ },
+ {
+  "id": "2052861086115953",
+  "name": "Conversor de HDMI para VGA com Entrada P2 + Cabo de Áudio P2",
+  "price": 39,
+  "category": "cables",
+  "condition": "Novo",
+  "image": "/fotos/2052861086115953.webp",
+  "featured": false
+ },
+ {
+  "id": "1111227491399806",
+  "name": "BATERIA 3V CR2025",
+  "price": 5,
+  "category": "power",
+  "condition": "Novo",
+  "image": "/fotos/1111227491399806.webp",
+  "featured": false
+ },
+ {
+  "id": "834263369775327",
+  "name": "Cabo USB Para Carregador ou Transferência de Dados",
+  "price": 20,
+  "category": "cables",
+  "condition": "Novo",
+  "image": "/fotos/834263369775327.webp",
+  "featured": false
+ },
+ {
+  "id": "1714419816915296",
+  "name": "Case USB 3.0 para HD ou SSD 2,5\"",
+  "price": 35,
+  "category": "storage",
+  "condition": "Novo",
+  "image": "/fotos/1714419816915296.webp",
+  "featured": false
+ },
+ {
+  "id": "1797659178324708",
+  "name": "Processador Intel Core 2 Duo E4600 LGA 775",
+  "price": 25,
+  "category": "cpu",
+  "condition": "Usado – condição razoável",
+  "image": "/fotos/1797659178324708.webp",
+  "featured": false
+ },
+ {
+  "id": "920675710638992",
+  "name": "Case USB 2.0 barato para HD de notebook ou SSD",
+  "price": 25,
+  "category": "storage",
+  "condition": "Novo",
+  "image": "/fotos/920675710638992.webp",
+  "featured": false
+ },
+ {
+  "id": "1559471125953278",
+  "name": "BATERIA 3V CR2032",
+  "price": 5,
+  "category": "power",
+  "condition": "Novo",
+  "image": "/fotos/1559471125953278.webp",
   "featured": false
  }
 ]
