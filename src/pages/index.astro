@@ -152,11 +152,11 @@ const waRyzen5 =
       .card {
         background: var(--card); border: 1px solid var(--border);
         border-radius: var(--radius); overflow: hidden;
-        display: flex; flex-direction: column;
+        display: flex; flex-direction: column; min-width: 0;
       }
-      .card-photo { padding: 16px; border: 0; background: #0a0f24; cursor: zoom-in; }
+      .card-photo { padding: 16px; border: 0; background: #0a0f24; cursor: zoom-in; min-width: 0; width: 100%; }
       .card-photo img {
-        width: 100%; aspect-ratio: 1; object-fit: contain; border-radius: 8px;
+        width: 100%; max-width: 100%; aspect-ratio: 1; object-fit: contain; border-radius: 8px;
       }
       .card-body { padding: 14px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
       .card-tags { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
