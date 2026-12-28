@@ -20,6 +20,11 @@ const waRyzen5 =
   encodeURIComponent(
     "Olá, Giltech! Vim pelo site e tenho um processador Ryzen 5 AM4 para vender. Pode avaliar?"
   );
+
+// Data da última conferência de preços: o site é reconstruído a cada
+// sincronização com o Marketplace, então a data do build (horário de Varginha)
+// é a data da última atualização do catálogo.
+const updatedAt = new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sao_Paulo" });
 ---
 
 <!doctype html>
@@ -406,18 +411,14 @@ const waRyzen5 =
           <div>
             <h2>GILTECH</h2>
             <p>Venda de peças de informática e computador gamer em Varginha, MG.</p>
-            <p>
-              WhatsApp: <a href={waGeral} target="_blank" rel="noopener">(35) 98823-0867</a>
-            </p>
           </div>
           <a class="btn btn-whats" href={waGeral} target="_blank" rel="noopener">
             Falar com a loja
           </a>
         </div>
         <p class="fineprint">
-          Preços e disponibilidade conferidos em 26/12/2026 e podem mudar. Confirme no
-          WhatsApp antes de fechar o pedido. Pagamento no cartão de crédito com acréscimo;
-          entrega em Varginha com taxa conforme a localidade.
+          Preços e disponibilidade conferidos em {updatedAt} e podem mudar. Confirme no
+          WhatsApp antes de fechar o pedido.
         </p>
       </div>
     </footer>
