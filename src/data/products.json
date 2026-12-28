@@ -1,5 +1,14 @@
 [
  {
+  "id": "1706255697607845",
+  "name": "SSD Sata 512gb Walram Novo e Lacrado",
+  "price": 399,
+  "category": "storage",
+  "condition": "Novo",
+  "image": "/fotos/1706255697607845.webp",
+  "featured": false
+ },
+ {
   "id": "1505295108245758",
   "name": "Mini Extensão Reforçada de 10A/20A para Microondas, Secador e Outros Aparelhos de 20A",
   "price": 29,
@@ -8,6 +17,15 @@
   "image": "/fotos/1505295108245758.webp",
   "featured": false,
   "note": "Suporta até 10A"
+ },
+ {
+  "id": "1175354725142950",
+  "name": "Extensão 5 metros com 3 tomadas - 10A - Preta - Bivolt 110/220v",
+  "price": 17,
+  "category": "other",
+  "condition": "Novo",
+  "image": "/fotos/1175354725142950.webp",
+  "featured": false
  },
  {
   "id": "1742165874142466",
@@ -523,6 +541,15 @@
   "featured": false
  },
  {
+  "id": "1042381198535881",
+  "name": "Suporte Articulado Com Pistao a Gas Para Monitor Zinnia Nimbo 110, 13 Pol. a 32 Pol., Preto",
+  "price": 119,
+  "category": "other",
+  "condition": "Novo",
+  "image": "/fotos/1042381198535881.webp",
+  "featured": false
+ },
+ {
   "id": "1412284644199247",
   "name": "Dissipador de Memória RAM DDR3, DDR4 e DDR5 HyperX Fury",
   "price": 35,
@@ -556,6 +583,15 @@
   "category": "cpu",
   "condition": "Novo",
   "image": "/fotos/2240313936764491.webp",
+  "featured": false
+ },
+ {
+  "id": "1039728665647266",
+  "name": "Memória RAM DDR3 8gb 1600mhz Usada VALOR UNITÁRIO. Última Unidade!",
+  "price": 99,
+  "category": "cpu",
+  "condition": "Usado — boas condições",
+  "image": "/fotos/1039728665647266.webp",
   "featured": false
  },
  {
@@ -1411,15 +1447,6 @@
   "category": "cooling",
   "condition": "Usado — boas condições",
   "image": "/fotos/37957916197185739.webp",
-  "featured": false
- },
- {
-  "id": "1396062458706138",
-  "name": "Rejunte de Piscina Epóxi Impermeável Quartzolit",
-  "price": 39,
-  "category": "tools",
-  "condition": "Novo",
-  "image": "/fotos/1396062458706138.webp",
   "featured": false
  },
  {
