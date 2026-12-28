@@ -215,7 +215,7 @@
  },
  {
   "id": "1068409789603787",
-  "name": "Pilha Alcalina Elgin AA 4 Unidades",
+  "name": "Pilha Alcalina Elgin AA 4 Unidades Alta Durabilidade",
   "price": 15,
   "category": "power",
   "condition": "Novo",
@@ -735,6 +735,18 @@
    "/fotos/27832717173093836-2.webp",
    "/fotos/27832717173093836-3.webp",
    "/fotos/27832717173093836-4.webp"
+  ],
+  "featured": false
+ },
+ {
+  "id": "28552641554332191",
+  "name": "Adaptador Bluetooth 5.3 Novo para Computador",
+  "price": 25,
+  "category": "cables",
+  "condition": "Novo",
+  "image": "/fotos/28552641554332191.webp",
+  "images": [
+   "/fotos/28552641554332191.webp"
   ],
   "featured": false
  },
@@ -1751,8 +1763,32 @@
   "featured": false
  },
  {
+  "id": "1589911942641297",
+  "name": "Protetor CLAMPER Pocket LCF, 3 Pinos, 10 Amperes, Bivolt, Transparente",
+  "price": 45,
+  "category": "power",
+  "condition": "Novo",
+  "image": "/fotos/1589911942641297.webp",
+  "images": [
+   "/fotos/1589911942641297.webp"
+  ],
+  "featured": false
+ },
+ {
+  "id": "894756493458217",
+  "name": "Protetor CLAMPER Pocket LCF, 3 Pinos, 20 Amperes, Bivolt, Transparente",
+  "price": 55,
+  "category": "power",
+  "condition": "Novo",
+  "image": "/fotos/894756493458217.webp",
+  "images": [
+   "/fotos/894756493458217.webp"
+  ],
+  "featured": false
+ },
+ {
   "id": "1074226928422758",
-  "name": "Protetor CLAMPER Pocket LCF, 3 Pinos, 10 Amperes, Bivolt",
+  "name": "Protetor CLAMPER Pocket LCF, 3 Pinos, 10 Amperes, Bivolt, Black",
   "price": 45,
   "category": "power",
   "condition": "Novo",
@@ -1764,7 +1800,7 @@
  },
  {
   "id": "1040844758727216",
-  "name": "Protetor CLAMPER Pocket LCF, 3 Pinos, 20 Amperes, Bivolt",
+  "name": "Protetor CLAMPER Pocket LCF, 3 Pinos, 20 Amperes, Bivolt, Black",
   "price": 55,
   "category": "power",
   "condition": "Novo",
@@ -1851,7 +1887,7 @@
  },
  {
   "id": "1454862420040853",
-  "name": "Filtro de Linha DPS ICLAMPER Energia 8 Tomadas, 127/220 volts, LCF, 1,3M, Bivolt",
+  "name": "Filtro de Linha DPS ICLAMPER Energia 8 Tomadas, 127/220 volts, LCF, 1,3M, Black, Bivolt",
   "price": 120,
   "category": "power",
   "condition": "Novo",
@@ -1863,8 +1899,21 @@
   "featured": false
  },
  {
+  "id": "28199633236368463",
+  "name": "Filtro de Linha DPS ICLAMPER Energia 8 Tomadas, 127/220 volts, LCF, 1,3M, Transparente, Bivolt",
+  "price": 120,
+  "category": "power",
+  "condition": "Novo",
+  "image": "/fotos/28199633236368463.webp",
+  "images": [
+   "/fotos/28199633236368463.webp",
+   "/fotos/28199633236368463-2.webp"
+  ],
+  "featured": false
+ },
+ {
   "id": "1529070788972556",
-  "name": "Filtro de Linha DPS ICLAMPER Energia 5 Tomadas, 127/220 volts, LCF, 1M, Bivolt",
+  "name": "Filtro de Linha DPS ICLAMPER Energia 5 Tomadas, 127/220 volts, LCF, 1M, Black, Bivolt",
   "price": 75,
   "category": "power",
   "condition": "Novo",
@@ -1873,6 +1922,21 @@
    "/fotos/1529070788972556.webp",
    "/fotos/1529070788972556-2.webp",
    "/fotos/1529070788972556-3.webp"
+  ],
+  "featured": false
+ },
+ {
+  "id": "1409669031088581",
+  "name": "Filtro de Linha DPS ICLAMPER Energia 5 Tomadas, 127/220 volts, LCF, 1M, Transparente, Bivolt",
+  "price": 75,
+  "category": "power",
+  "condition": "Novo",
+  "image": "/fotos/1409669031088581.webp",
+  "images": [
+   "/fotos/1409669031088581.webp",
+   "/fotos/1409669031088581-2.webp",
+   "/fotos/1409669031088581-3.webp",
+   "/fotos/1409669031088581-4.webp"
   ],
   "featured": false
  },
@@ -1921,7 +1985,7 @@
  },
  {
   "id": "1627385029167616",
-  "name": "Adaptador Bluetooth Novo para Computador",
+  "name": "Adaptador Bluetooth 5.0 Novo para Computador",
   "price": 25,
   "category": "cables",
   "condition": "Novo",
@@ -2354,6 +2418,18 @@
   "image": "/fotos/1583771120209144.webp",
   "images": [
    "/fotos/1583771120209144.webp"
+  ],
+  "featured": false
+ },
+ {
+  "id": "3019137758289225",
+  "name": "Pila Alcalina Elgin AA 4 unidades",
+  "price": 15,
+  "category": "power",
+  "condition": "Novo",
+  "image": "/fotos/3019137758289225.webp",
+  "images": [
+   "/fotos/3019137758289225.webp"
   ],
   "featured": false
  },
