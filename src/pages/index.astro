@@ -68,6 +68,16 @@ const updatedAt = new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sa
       a { color: inherit; }
       img { max-width: 100%; display: block; }
       .wrap { max-width: 1180px; margin: 0 auto; padding: 0 16px; }
+      /* Layout responsivo: o conteúdo alarga junto com a tela. Em telas
+         largas e ultra-wide o limite sobe e a grade de produtos ganha mais
+         colunas sozinha (auto-fill); acima de 1800px o texto não estica mais,
+         para não ficar comprido demais. Em telas pequenas continua igual. */
+      @media (min-width: 1600px) {
+        .wrap, .topbar-in { max-width: 1480px; }
+      }
+      @media (min-width: 2200px) {
+        .wrap, .topbar-in { max-width: 1800px; }
+      }
 
       /* ---------- topo ---------- */
       .topbar {
