@@ -6,6 +6,11 @@
   "category": "storage",
   "condition": "Novo",
   "image": "/fotos/1706255697607845.webp",
+  "images": [
+   "/fotos/1706255697607845.webp",
+   "/fotos/1706255697607845-2.webp",
+   "/fotos/1706255697607845-3.webp"
+  ],
   "featured": false
  },
  {
@@ -15,6 +20,9 @@
   "category": "power",
   "condition": "Novo",
   "image": "/fotos/1505295108245758.webp",
+  "images": [
+   "/fotos/1505295108245758.webp"
+  ],
   "featured": false,
   "note": "Suporta até 10A"
  },
@@ -25,6 +33,10 @@
   "category": "other",
   "condition": "Novo",
   "image": "/fotos/1175354725142950.webp",
+  "images": [
+   "/fotos/1175354725142950.webp",
+   "/fotos/1175354725142950-2.webp"
+  ],
   "featured": false
  },
  {
@@ -34,6 +46,9 @@
   "category": "power",
   "condition": "Novo",
   "image": "/fotos/1742165874142466.webp",
+  "images": [
+   "/fotos/1742165874142466.webp"
+  ],
   "featured": false
  },
  {
@@ -43,6 +58,12 @@
   "category": "gamer",
   "condition": "Novo",
   "image": "/fotos/2449102278953991.webp",
+  "images": [
+   "/fotos/2449102278953991.webp",
+   "/fotos/2449102278953991-2.webp",
+   "/fotos/2449102278953991-3.webp",
+   "/fotos/2449102278953991-4.webp"
+  ],
   "featured": true
  },
  {
@@ -52,6 +73,11 @@
   "category": "power",
   "condition": "Novo",
   "image": "/fotos/1211942144849327.webp",
+  "images": [
+   "/fotos/1211942144849327.webp",
+   "/fotos/1211942144849327-2.webp",
+   "/fotos/1211942144849327-3.webp"
+  ],
   "featured": false
  },
  {
@@ -61,6 +87,10 @@
   "category": "tools",
   "condition": "Novo",
   "image": "/fotos/1215573741145062.webp",
+  "images": [
+   "/fotos/1215573741145062.webp",
+   "/fotos/1215573741145062-2.webp"
+  ],
   "featured": false
  },
  {
@@ -70,6 +100,9 @@
   "category": "storage",
   "condition": "Novo",
   "image": "/fotos/30173187892279167.webp",
+  "images": [
+   "/fotos/30173187892279167.webp"
+  ],
   "featured": false
  },
  {
@@ -79,6 +112,12 @@
   "category": "tools",
   "condition": "Novo",
   "image": "/fotos/1150550094621569.webp",
+  "images": [
+   "/fotos/1150550094621569.webp",
+   "/fotos/1150550094621569-2.webp",
+   "/fotos/1150550094621569-3.webp",
+   "/fotos/1150550094621569-4.webp"
+  ],
   "featured": false
  },
  {
@@ -88,6 +127,10 @@
   "category": "gamer",
   "condition": "Novo",
   "image": "/fotos/2254105195521902.webp",
+  "images": [
+   "/fotos/2254105195521902.webp",
+   "/fotos/2254105195521902-2.webp"
+  ],
   "featured": true
  },
  {
@@ -97,6 +140,12 @@
   "category": "gamer",
   "condition": "Novo",
   "image": "/fotos/1029427653570636.webp",
+  "images": [
+   "/fotos/1029427653570636.webp",
+   "/fotos/1029427653570636-2.webp",
+   "/fotos/1029427653570636-3.webp",
+   "/fotos/1029427653570636-4.webp"
+  ],
   "featured": true
  },
  {
@@ -106,6 +155,10 @@
   "category": "storage",
   "condition": "Novo",
   "image": "/fotos/1743402800836936.webp",
+  "images": [
+   "/fotos/1743402800836936.webp",
+   "/fotos/1743402800836936-2.webp"
+  ],
   "featured": false
  },
  {
@@ -115,6 +168,9 @@
   "category": "gamer",
   "condition": "Usado — boas condições",
   "image": "/fotos/1700120024803448.webp",
+  "images": [
+   "/fotos/1700120024803448.webp"
+  ],
   "featured": true
  },
  {
@@ -124,6 +180,10 @@
   "category": "storage",
   "condition": "Usado — estado de novo",
   "image": "/fotos/1532681965625732.webp",
+  "images": [
+   "/fotos/1532681965625732.webp",
+   "/fotos/1532681965625732-2.webp"
+  ],
   "featured": false
  },
  {
@@ -133,6 +193,12 @@
   "category": "cooling",
   "condition": "Novo",
   "image": "/fotos/1435143218602509.webp",
+  "images": [
+   "/fotos/1435143218602509.webp",
+   "/fotos/1435143218602509-2.webp",
+   "/fotos/1435143218602509-3.webp",
+   "/fotos/1435143218602509-4.webp"
+  ],
   "featured": true
  },
  {
@@ -142,6 +208,9 @@
   "category": "storage",
   "condition": "Novo",
   "image": "/fotos/1128529899807820.webp",
+  "images": [
+   "/fotos/1128529899807820.webp"
+  ],
   "featured": false
  },
  {
@@ -151,6 +220,9 @@
   "category": "power",
   "condition": "Novo",
   "image": "/fotos/1068409789603787.webp",
+  "images": [
+   "/fotos/1068409789603787.webp"
+  ],
   "featured": false
  },
  {
@@ -160,6 +232,12 @@
   "category": "cpu",
   "condition": "Novo",
   "image": "/fotos/1610751486995794.webp",
+  "images": [
+   "/fotos/1610751486995794.webp",
+   "/fotos/1610751486995794-2.webp",
+   "/fotos/1610751486995794-3.webp",
+   "/fotos/1610751486995794-4.webp"
+  ],
   "featured": true
  },
  {
@@ -169,6 +247,9 @@
   "category": "gamer",
   "condition": "Novo",
   "image": "/fotos/1149395261130238.webp",
+  "images": [
+   "/fotos/1149395261130238.webp"
+  ],
   "featured": false
  },
  {
@@ -178,6 +259,9 @@
   "category": "cooling",
   "condition": "Novo",
   "image": "/fotos/1359837629451852.webp",
+  "images": [
+   "/fotos/1359837629451852.webp"
+  ],
   "featured": false
  },
  {
@@ -187,6 +271,12 @@
   "category": "gamer",
   "condition": "Usado — estado de novo",
   "image": "/fotos/1751126676627001.webp",
+  "images": [
+   "/fotos/1751126676627001.webp",
+   "/fotos/1751126676627001-2.webp",
+   "/fotos/1751126676627001-3.webp",
+   "/fotos/1751126676627001-4.webp"
+  ],
   "featured": false
  },
  {
@@ -196,6 +286,12 @@
   "category": "storage",
   "condition": "Novo",
   "image": "/fotos/1543597957792534.webp",
+  "images": [
+   "/fotos/1543597957792534.webp",
+   "/fotos/1543597957792534-2.webp",
+   "/fotos/1543597957792534-3.webp",
+   "/fotos/1543597957792534-4.webp"
+  ],
   "featured": false
  },
  {
@@ -205,6 +301,12 @@
   "category": "other",
   "condition": "Novo",
   "image": "/fotos/2776083602786761.webp",
+  "images": [
+   "/fotos/2776083602786761.webp",
+   "/fotos/2776083602786761-2.webp",
+   "/fotos/2776083602786761-3.webp",
+   "/fotos/2776083602786761-4.webp"
+  ],
   "featured": false
  },
  {
@@ -214,6 +316,10 @@
   "category": "storage",
   "condition": "Novo",
   "image": "/fotos/1464510745603225.webp",
+  "images": [
+   "/fotos/1464510745603225.webp",
+   "/fotos/1464510745603225-2.webp"
+  ],
   "featured": true
  },
  {
@@ -223,6 +329,10 @@
   "category": "tools",
   "condition": "Novo",
   "image": "/fotos/2201062167424829.webp",
+  "images": [
+   "/fotos/2201062167424829.webp",
+   "/fotos/2201062167424829-2.webp"
+  ],
   "featured": false
  },
  {
@@ -232,6 +342,10 @@
   "category": "storage",
   "condition": "Novo",
   "image": "/fotos/988521890979251.webp",
+  "images": [
+   "/fotos/988521890979251.webp",
+   "/fotos/988521890979251-2.webp"
+  ],
   "featured": true
  },
  {
@@ -241,6 +355,10 @@
   "category": "power",
   "condition": "Novo",
   "image": "/fotos/1126232466474147.webp",
+  "images": [
+   "/fotos/1126232466474147.webp",
+   "/fotos/1126232466474147-2.webp"
+  ],
   "featured": false
  },
  {
@@ -250,6 +368,10 @@
   "category": "tools",
   "condition": "Novo",
   "image": "/fotos/2990015101331079.webp",
+  "images": [
+   "/fotos/2990015101331079.webp",
+   "/fotos/2990015101331079-2.webp"
+  ],
   "featured": false
  },
  {
@@ -259,6 +381,12 @@
   "category": "cooling",
   "condition": "Novo",
   "image": "/fotos/1643718640545290.webp",
+  "images": [
+   "/fotos/1643718640545290.webp",
+   "/fotos/1643718640545290-2.webp",
+   "/fotos/1643718640545290-3.webp",
+   "/fotos/1643718640545290-4.webp"
+  ],
   "featured": false
  },
  {
@@ -268,6 +396,9 @@
   "category": "cpu",
   "condition": "Novo",
   "image": "/fotos/1519534949968851.webp",
+  "images": [
+   "/fotos/1519534949968851.webp"
+  ],
   "featured": false
  },
  {
@@ -277,6 +408,9 @@
   "category": "cooling",
   "condition": "Novo",
   "image": "/fotos/2036049454220032.webp",
+  "images": [
+   "/fotos/2036049454220032.webp"
+  ],
   "featured": false
  },
  {
@@ -286,6 +420,9 @@
   "category": "cables",
   "condition": "Novo",
   "image": "/fotos/3060921730917676.webp",
+  "images": [
+   "/fotos/3060921730917676.webp"
+  ],
   "featured": false
  },
  {
@@ -295,6 +432,12 @@
   "category": "gamer",
   "condition": "Novo",
   "image": "/fotos/3340936509432093.webp",
+  "images": [
+   "/fotos/3340936509432093.webp",
+   "/fotos/3340936509432093-2.webp",
+   "/fotos/3340936509432093-3.webp",
+   "/fotos/3340936509432093-4.webp"
+  ],
   "featured": false
  },
  {
@@ -304,6 +447,9 @@
   "category": "cables",
   "condition": "Novo",
   "image": "/fotos/2350600105713752.webp",
+  "images": [
+   "/fotos/2350600105713752.webp"
+  ],
   "featured": false
  },
  {
@@ -313,6 +459,12 @@
   "category": "gamer",
   "condition": "Novo",
   "image": "/fotos/1659456208942244.webp",
+  "images": [
+   "/fotos/1659456208942244.webp",
+   "/fotos/1659456208942244-2.webp",
+   "/fotos/1659456208942244-3.webp",
+   "/fotos/1659456208942244-4.webp"
+  ],
   "featured": false
  },
  {
@@ -322,6 +474,12 @@
   "category": "gamer",
   "condition": "Novo",
   "image": "/fotos/1754100362307160.webp",
+  "images": [
+   "/fotos/1754100362307160.webp",
+   "/fotos/1754100362307160-2.webp",
+   "/fotos/1754100362307160-3.webp",
+   "/fotos/1754100362307160-4.webp"
+  ],
   "featured": false
  },
  {
@@ -331,6 +489,12 @@
   "category": "gamer",
   "condition": "Novo",
   "image": "/fotos/3575828442594741.webp",
+  "images": [
+   "/fotos/3575828442594741.webp",
+   "/fotos/3575828442594741-2.webp",
+   "/fotos/3575828442594741-3.webp",
+   "/fotos/3575828442594741-4.webp"
+  ],
   "featured": false
  },
  {
@@ -340,6 +504,12 @@
   "category": "other",
   "condition": "Novo",
   "image": "/fotos/946004188554687.webp",
+  "images": [
+   "/fotos/946004188554687.webp",
+   "/fotos/946004188554687-2.webp",
+   "/fotos/946004188554687-3.webp",
+   "/fotos/946004188554687-4.webp"
+  ],
   "featured": false
  },
  {
@@ -349,6 +519,9 @@
   "category": "gamer",
   "condition": "Novo",
   "image": "/fotos/2521521398312656.webp",
+  "images": [
+   "/fotos/2521521398312656.webp"
+  ],
   "featured": false
  },
  {
@@ -358,6 +531,10 @@
   "category": "other",
   "condition": "Novo",
   "image": "/fotos/2341721836363014.webp",
+  "images": [
+   "/fotos/2341721836363014.webp",
+   "/fotos/2341721836363014-2.webp"
+  ],
   "featured": true
  },
  {
@@ -367,6 +544,10 @@
   "category": "gamer",
   "condition": "Novo",
   "image": "/fotos/1786689619423278.webp",
+  "images": [
+   "/fotos/1786689619423278.webp",
+   "/fotos/1786689619423278-2.webp"
+  ],
   "featured": false
  },
  {
@@ -376,6 +557,10 @@
   "category": "cpu",
   "condition": "Novo",
   "image": "/fotos/1393602648772233.webp",
+  "images": [
+   "/fotos/1393602648772233.webp",
+   "/fotos/1393602648772233-2.webp"
+  ],
   "featured": false
  },
  {
@@ -385,6 +570,10 @@
   "category": "tools",
   "condition": "Novo",
   "image": "/fotos/1383068926625321.webp",
+  "images": [
+   "/fotos/1383068926625321.webp",
+   "/fotos/1383068926625321-2.webp"
+  ],
   "featured": false
  },
  {
@@ -394,6 +583,9 @@
   "category": "cooling",
   "condition": "Novo",
   "image": "/fotos/1042547998572801.webp",
+  "images": [
+   "/fotos/1042547998572801.webp"
+  ],
   "featured": false
  },
  {
@@ -403,6 +595,12 @@
   "category": "tools",
   "condition": "Novo",
   "image": "/fotos/1057219336912574.webp",
+  "images": [
+   "/fotos/1057219336912574.webp",
+   "/fotos/1057219336912574-2.webp",
+   "/fotos/1057219336912574-3.webp",
+   "/fotos/1057219336912574-4.webp"
+  ],
   "featured": false
  },
  {
@@ -412,6 +610,12 @@
   "category": "gamer",
   "condition": "Novo",
   "image": "/fotos/4381085465554108.webp",
+  "images": [
+   "/fotos/4381085465554108.webp",
+   "/fotos/4381085465554108-2.webp",
+   "/fotos/4381085465554108-3.webp",
+   "/fotos/4381085465554108-4.webp"
+  ],
   "featured": false
  },
  {
@@ -421,6 +625,9 @@
   "category": "cables",
   "condition": "Usado — estado de novo",
   "image": "/fotos/2112057492721132.webp",
+  "images": [
+   "/fotos/2112057492721132.webp"
+  ],
   "featured": false
  },
  {
@@ -430,6 +637,10 @@
   "category": "power",
   "condition": "Novo",
   "image": "/fotos/3630824093737098.webp",
+  "images": [
+   "/fotos/3630824093737098.webp",
+   "/fotos/3630824093737098-2.webp"
+  ],
   "featured": false
  },
  {
@@ -439,6 +650,12 @@
   "category": "tools",
   "condition": "Novo",
   "image": "/fotos/2250793105764059.webp",
+  "images": [
+   "/fotos/2250793105764059.webp",
+   "/fotos/2250793105764059-2.webp",
+   "/fotos/2250793105764059-3.webp",
+   "/fotos/2250793105764059-4.webp"
+  ],
   "featured": false
  },
  {
@@ -448,6 +665,9 @@
   "category": "storage",
   "condition": "Novo",
   "image": "/fotos/1022147977542665.webp",
+  "images": [
+   "/fotos/1022147977542665.webp"
+  ],
   "featured": false
  },
  {
@@ -457,6 +677,9 @@
   "category": "cables",
   "condition": "Novo",
   "image": "/fotos/2090139751855845.webp",
+  "images": [
+   "/fotos/2090139751855845.webp"
+  ],
   "featured": false
  },
  {
@@ -466,6 +689,9 @@
   "category": "other",
   "condition": "Novo",
   "image": "/fotos/1717937342831052.webp",
+  "images": [
+   "/fotos/1717937342831052.webp"
+  ],
   "featured": false
  },
  {
@@ -475,6 +701,11 @@
   "category": "gamer",
   "condition": "Novo",
   "image": "/fotos/1428212679199832.webp",
+  "images": [
+   "/fotos/1428212679199832.webp",
+   "/fotos/1428212679199832-2.webp",
+   "/fotos/1428212679199832-3.webp"
+  ],
   "featured": false
  },
  {
@@ -484,6 +715,12 @@
   "category": "storage",
   "condition": "Novo",
   "image": "/fotos/1693589078537797.webp",
+  "images": [
+   "/fotos/1693589078537797.webp",
+   "/fotos/1693589078537797-2.webp",
+   "/fotos/1693589078537797-3.webp",
+   "/fotos/1693589078537797-4.webp"
+  ],
   "featured": false
  },
  {
@@ -493,6 +730,12 @@
   "category": "cables",
   "condition": "Novo",
   "image": "/fotos/27832717173093836.webp",
+  "images": [
+   "/fotos/27832717173093836.webp",
+   "/fotos/27832717173093836-2.webp",
+   "/fotos/27832717173093836-3.webp",
+   "/fotos/27832717173093836-4.webp"
+  ],
   "featured": false
  },
  {
@@ -502,6 +745,12 @@
   "category": "gamer",
   "condition": "Novo",
   "image": "/fotos/1588357482767454.webp",
+  "images": [
+   "/fotos/1588357482767454.webp",
+   "/fotos/1588357482767454-2.webp",
+   "/fotos/1588357482767454-3.webp",
+   "/fotos/1588357482767454-4.webp"
+  ],
   "featured": false
  },
  {
@@ -511,6 +760,10 @@
   "category": "other",
   "condition": "Novo",
   "image": "/fotos/1706920353725937.webp",
+  "images": [
+   "/fotos/1706920353725937.webp",
+   "/fotos/1706920353725937-2.webp"
+  ],
   "featured": false
  },
  {
@@ -520,6 +773,9 @@
   "category": "cables",
   "condition": "Novo",
   "image": "/fotos/1560046612189858.webp",
+  "images": [
+   "/fotos/1560046612189858.webp"
+  ],
   "featured": false
  },
  {
@@ -529,6 +785,9 @@
   "category": "storage",
   "condition": "Novo",
   "image": "/fotos/1063305826163609.webp",
+  "images": [
+   "/fotos/1063305826163609.webp"
+  ],
   "featured": false
  },
  {
@@ -538,6 +797,12 @@
   "category": "tools",
   "condition": "Novo",
   "image": "/fotos/2527622844398061.webp",
+  "images": [
+   "/fotos/2527622844398061.webp",
+   "/fotos/2527622844398061-2.webp",
+   "/fotos/2527622844398061-3.webp",
+   "/fotos/2527622844398061-4.webp"
+  ],
   "featured": false
  },
  {
@@ -547,6 +812,12 @@
   "category": "other",
   "condition": "Novo",
   "image": "/fotos/1042381198535881.webp",
+  "images": [
+   "/fotos/1042381198535881.webp",
+   "/fotos/1042381198535881-2.webp",
+   "/fotos/1042381198535881-3.webp",
+   "/fotos/1042381198535881-4.webp"
+  ],
   "featured": false
  },
  {
@@ -556,6 +827,12 @@
   "category": "cpu",
   "condition": "Novo",
   "image": "/fotos/1412284644199247.webp",
+  "images": [
+   "/fotos/1412284644199247.webp",
+   "/fotos/1412284644199247-2.webp",
+   "/fotos/1412284644199247-3.webp",
+   "/fotos/1412284644199247-4.webp"
+  ],
   "featured": false
  },
  {
@@ -565,6 +842,11 @@
   "category": "cables",
   "condition": "Novo",
   "image": "/fotos/1577827010508937.webp",
+  "images": [
+   "/fotos/1577827010508937.webp",
+   "/fotos/1577827010508937-2.webp",
+   "/fotos/1577827010508937-3.webp"
+  ],
   "featured": false
  },
  {
@@ -574,6 +856,12 @@
   "category": "gamer",
   "condition": "Novo",
   "image": "/fotos/27660014793698816.webp",
+  "images": [
+   "/fotos/27660014793698816.webp",
+   "/fotos/27660014793698816-2.webp",
+   "/fotos/27660014793698816-3.webp",
+   "/fotos/27660014793698816-4.webp"
+  ],
   "featured": false
  },
  {
@@ -583,6 +871,9 @@
   "category": "cpu",
   "condition": "Novo",
   "image": "/fotos/2240313936764491.webp",
+  "images": [
+   "/fotos/2240313936764491.webp"
+  ],
   "featured": false
  },
  {
@@ -592,6 +883,9 @@
   "category": "cpu",
   "condition": "Usado — boas condições",
   "image": "/fotos/1039728665647266.webp",
+  "images": [
+   "/fotos/1039728665647266.webp"
+  ],
   "featured": false
  },
  {
@@ -601,6 +895,12 @@
   "category": "cables",
   "condition": "Novo",
   "image": "/fotos/1434731565171156.webp",
+  "images": [
+   "/fotos/1434731565171156.webp",
+   "/fotos/1434731565171156-2.webp",
+   "/fotos/1434731565171156-3.webp",
+   "/fotos/1434731565171156-4.webp"
+  ],
   "featured": false
  },
  {
@@ -610,6 +910,12 @@
   "category": "cooling",
   "condition": "Novo",
   "image": "/fotos/3767899313349499.webp",
+  "images": [
+   "/fotos/3767899313349499.webp",
+   "/fotos/3767899313349499-2.webp",
+   "/fotos/3767899313349499-3.webp",
+   "/fotos/3767899313349499-4.webp"
+  ],
   "featured": false
  },
  {
@@ -619,6 +925,12 @@
   "category": "tools",
   "condition": "Novo",
   "image": "/fotos/2314738315597643.webp",
+  "images": [
+   "/fotos/2314738315597643.webp",
+   "/fotos/2314738315597643-2.webp",
+   "/fotos/2314738315597643-3.webp",
+   "/fotos/2314738315597643-4.webp"
+  ],
   "featured": false
  },
  {
@@ -628,6 +940,12 @@
   "category": "cooling",
   "condition": "Novo",
   "image": "/fotos/1085792687740750.webp",
+  "images": [
+   "/fotos/1085792687740750.webp",
+   "/fotos/1085792687740750-2.webp",
+   "/fotos/1085792687740750-3.webp",
+   "/fotos/1085792687740750-4.webp"
+  ],
   "featured": false
  },
  {
@@ -637,6 +955,12 @@
   "category": "cooling",
   "condition": "Novo",
   "image": "/fotos/1397073595090345.webp",
+  "images": [
+   "/fotos/1397073595090345.webp",
+   "/fotos/1397073595090345-2.webp",
+   "/fotos/1397073595090345-3.webp",
+   "/fotos/1397073595090345-4.webp"
+  ],
   "featured": false
  },
  {
@@ -646,6 +970,12 @@
   "category": "cooling",
   "condition": "Novo",
   "image": "/fotos/1386709236987362.webp",
+  "images": [
+   "/fotos/1386709236987362.webp",
+   "/fotos/1386709236987362-2.webp",
+   "/fotos/1386709236987362-3.webp",
+   "/fotos/1386709236987362-4.webp"
+  ],
   "featured": false
  },
  {
@@ -655,6 +985,12 @@
   "category": "cooling",
   "condition": "Novo",
   "image": "/fotos/1424388626218332.webp",
+  "images": [
+   "/fotos/1424388626218332.webp",
+   "/fotos/1424388626218332-2.webp",
+   "/fotos/1424388626218332-3.webp",
+   "/fotos/1424388626218332-4.webp"
+  ],
   "featured": false
  },
  {
@@ -664,6 +1000,9 @@
   "category": "cables",
   "condition": "Novo",
   "image": "/fotos/1052311200953022.webp",
+  "images": [
+   "/fotos/1052311200953022.webp"
+  ],
   "featured": false
  },
  {
@@ -673,6 +1012,9 @@
   "category": "cables",
   "condition": "Novo",
   "image": "/fotos/942713528091916.webp",
+  "images": [
+   "/fotos/942713528091916.webp"
+  ],
   "featured": false
  },
  {
@@ -682,6 +1024,9 @@
   "category": "cables",
   "condition": "Novo",
   "image": "/fotos/2041879526692507.webp",
+  "images": [
+   "/fotos/2041879526692507.webp"
+  ],
   "featured": false
  },
  {
@@ -691,6 +1036,9 @@
   "category": "cpu",
   "condition": "Novo",
   "image": "/fotos/1861018124877316.webp",
+  "images": [
+   "/fotos/1861018124877316.webp"
+  ],
   "featured": false
  },
  {
@@ -700,6 +1048,9 @@
   "category": "cpu",
   "condition": "Novo",
   "image": "/fotos/1380328624294625.webp",
+  "images": [
+   "/fotos/1380328624294625.webp"
+  ],
   "featured": false
  },
  {
@@ -709,6 +1060,10 @@
   "category": "cooling",
   "condition": "Novo",
   "image": "/fotos/1903159810658265.webp",
+  "images": [
+   "/fotos/1903159810658265.webp",
+   "/fotos/1903159810658265-2.webp"
+  ],
   "featured": false
  },
  {
@@ -718,6 +1073,10 @@
   "category": "cpu",
   "condition": "Novo",
   "image": "/fotos/2712391639155094.webp",
+  "images": [
+   "/fotos/2712391639155094.webp",
+   "/fotos/2712391639155094-2.webp"
+  ],
   "featured": true
  },
  {
@@ -727,6 +1086,9 @@
   "category": "storage",
   "condition": "Novo",
   "image": "/fotos/951560931329548.webp",
+  "images": [
+   "/fotos/951560931329548.webp"
+  ],
   "featured": false
  },
  {
@@ -736,6 +1098,11 @@
   "category": "gamer",
   "condition": "Novo",
   "image": "/fotos/1472342094616559.webp",
+  "images": [
+   "/fotos/1472342094616559.webp",
+   "/fotos/1472342094616559-2.webp",
+   "/fotos/1472342094616559-3.webp"
+  ],
   "featured": false
  },
  {
@@ -745,6 +1112,12 @@
   "category": "cooling",
   "condition": "Novo",
   "image": "/fotos/2902707750079766.webp",
+  "images": [
+   "/fotos/2902707750079766.webp",
+   "/fotos/2902707750079766-2.webp",
+   "/fotos/2902707750079766-3.webp",
+   "/fotos/2902707750079766-4.webp"
+  ],
   "featured": false
  },
  {
@@ -754,6 +1127,9 @@
   "category": "cables",
   "condition": "Novo",
   "image": "/fotos/2500686410416042.webp",
+  "images": [
+   "/fotos/2500686410416042.webp"
+  ],
   "featured": false
  },
  {
@@ -763,6 +1139,12 @@
   "category": "cooling",
   "condition": "Novo",
   "image": "/fotos/2500094093817285.webp",
+  "images": [
+   "/fotos/2500094093817285.webp",
+   "/fotos/2500094093817285-2.webp",
+   "/fotos/2500094093817285-3.webp",
+   "/fotos/2500094093817285-4.webp"
+  ],
   "featured": false
  },
  {
@@ -772,6 +1154,12 @@
   "category": "cooling",
   "condition": "Novo",
   "image": "/fotos/2092207161375523.webp",
+  "images": [
+   "/fotos/2092207161375523.webp",
+   "/fotos/2092207161375523-2.webp",
+   "/fotos/2092207161375523-3.webp",
+   "/fotos/2092207161375523-4.webp"
+  ],
   "featured": false
  },
  {
@@ -781,6 +1169,12 @@
   "category": "cooling",
   "condition": "Novo",
   "image": "/fotos/28676108235308745.webp",
+  "images": [
+   "/fotos/28676108235308745.webp",
+   "/fotos/28676108235308745-2.webp",
+   "/fotos/28676108235308745-3.webp",
+   "/fotos/28676108235308745-4.webp"
+  ],
   "featured": false
  },
  {
@@ -790,6 +1184,12 @@
   "category": "cooling",
   "condition": "Novo",
   "image": "/fotos/2591222421342233.webp",
+  "images": [
+   "/fotos/2591222421342233.webp",
+   "/fotos/2591222421342233-2.webp",
+   "/fotos/2591222421342233-3.webp",
+   "/fotos/2591222421342233-4.webp"
+  ],
   "featured": false
  },
  {
@@ -799,6 +1199,9 @@
   "category": "gamer",
   "condition": "Novo",
   "image": "/fotos/27961023466879834.webp",
+  "images": [
+   "/fotos/27961023466879834.webp"
+  ],
   "featured": false
  },
  {
@@ -808,6 +1211,10 @@
   "category": "cooling",
   "condition": "Novo",
   "image": "/fotos/2151039612426202.webp",
+  "images": [
+   "/fotos/2151039612426202.webp",
+   "/fotos/2151039612426202-2.webp"
+  ],
   "featured": false
  },
  {
@@ -817,6 +1224,11 @@
   "category": "cooling",
   "condition": "Novo",
   "image": "/fotos/2314716715942661.webp",
+  "images": [
+   "/fotos/2314716715942661.webp",
+   "/fotos/2314716715942661-2.webp",
+   "/fotos/2314716715942661-3.webp"
+  ],
   "featured": false
  },
  {
@@ -826,6 +1238,9 @@
   "category": "cooling",
   "condition": "Novo",
   "image": "/fotos/2163869144525353.webp",
+  "images": [
+   "/fotos/2163869144525353.webp"
+  ],
   "featured": false
  },
  {
@@ -835,6 +1250,9 @@
   "category": "cables",
   "condition": "Novo",
   "image": "/fotos/983762934677924.webp",
+  "images": [
+   "/fotos/983762934677924.webp"
+  ],
   "featured": false
  },
  {
@@ -844,6 +1262,11 @@
   "category": "cooling",
   "condition": "Novo",
   "image": "/fotos/1595611408678907.webp",
+  "images": [
+   "/fotos/1595611408678907.webp",
+   "/fotos/1595611408678907-2.webp",
+   "/fotos/1595611408678907-3.webp"
+  ],
   "featured": false
  },
  {
@@ -853,6 +1276,12 @@
   "category": "cooling",
   "condition": "Novo",
   "image": "/fotos/1692531565571094.webp",
+  "images": [
+   "/fotos/1692531565571094.webp",
+   "/fotos/1692531565571094-2.webp",
+   "/fotos/1692531565571094-3.webp",
+   "/fotos/1692531565571094-4.webp"
+  ],
   "featured": false
  },
  {
@@ -862,6 +1291,10 @@
   "category": "cooling",
   "condition": "Novo",
   "image": "/fotos/4637035609862696.webp",
+  "images": [
+   "/fotos/4637035609862696.webp",
+   "/fotos/4637035609862696-2.webp"
+  ],
   "featured": false
  },
  {
@@ -871,6 +1304,12 @@
   "category": "cooling",
   "condition": "Novo",
   "image": "/fotos/1084032227530019.webp",
+  "images": [
+   "/fotos/1084032227530019.webp",
+   "/fotos/1084032227530019-2.webp",
+   "/fotos/1084032227530019-3.webp",
+   "/fotos/1084032227530019-4.webp"
+  ],
   "featured": false
  },
  {
@@ -880,6 +1319,9 @@
   "category": "cables",
   "condition": "Novo",
   "image": "/fotos/1943938319636865.webp",
+  "images": [
+   "/fotos/1943938319636865.webp"
+  ],
   "featured": false
  },
  {
@@ -889,6 +1331,9 @@
   "category": "cables",
   "condition": "Novo",
   "image": "/fotos/2522522804925987.webp",
+  "images": [
+   "/fotos/2522522804925987.webp"
+  ],
   "featured": false
  },
  {
@@ -898,6 +1343,10 @@
   "category": "cables",
   "condition": "Novo",
   "image": "/fotos/2251029775650481.webp",
+  "images": [
+   "/fotos/2251029775650481.webp",
+   "/fotos/2251029775650481-2.webp"
+  ],
   "featured": false
  },
  {
@@ -907,6 +1356,10 @@
   "category": "cables",
   "condition": "Novo",
   "image": "/fotos/1438038471716082.webp",
+  "images": [
+   "/fotos/1438038471716082.webp",
+   "/fotos/1438038471716082-2.webp"
+  ],
   "featured": false
  },
  {
@@ -916,6 +1369,12 @@
   "category": "power",
   "condition": "Novo",
   "image": "/fotos/4729596703921486.webp",
+  "images": [
+   "/fotos/4729596703921486.webp",
+   "/fotos/4729596703921486-2.webp",
+   "/fotos/4729596703921486-3.webp",
+   "/fotos/4729596703921486-4.webp"
+  ],
   "featured": false
  },
  {
@@ -925,6 +1384,10 @@
   "category": "cpu",
   "condition": "Usado — estado de novo",
   "image": "/fotos/1487177473219661.webp",
+  "images": [
+   "/fotos/1487177473219661.webp",
+   "/fotos/1487177473219661-2.webp"
+  ],
   "featured": false
  },
  {
@@ -934,6 +1397,12 @@
   "category": "gamer",
   "condition": "Novo",
   "image": "/fotos/1421449006530204.webp",
+  "images": [
+   "/fotos/1421449006530204.webp",
+   "/fotos/1421449006530204-2.webp",
+   "/fotos/1421449006530204-3.webp",
+   "/fotos/1421449006530204-4.webp"
+  ],
   "featured": false
  },
  {
@@ -943,6 +1412,12 @@
   "category": "gamer",
   "condition": "Novo",
   "image": "/fotos/2112787532649074.webp",
+  "images": [
+   "/fotos/2112787532649074.webp",
+   "/fotos/2112787532649074-2.webp",
+   "/fotos/2112787532649074-3.webp",
+   "/fotos/2112787532649074-4.webp"
+  ],
   "featured": false
  },
  {
@@ -952,6 +1427,12 @@
   "category": "gamer",
   "condition": "Novo",
   "image": "/fotos/1574509201121485.webp",
+  "images": [
+   "/fotos/1574509201121485.webp",
+   "/fotos/1574509201121485-2.webp",
+   "/fotos/1574509201121485-3.webp",
+   "/fotos/1574509201121485-4.webp"
+  ],
   "featured": false
  },
  {
@@ -961,6 +1442,9 @@
   "category": "cpu",
   "condition": "Novo",
   "image": "/fotos/1670644091295468.webp",
+  "images": [
+   "/fotos/1670644091295468.webp"
+  ],
   "featured": true
  },
  {
@@ -970,6 +1454,9 @@
   "category": "tools",
   "condition": "Novo",
   "image": "/fotos/1733821321183291.webp",
+  "images": [
+   "/fotos/1733821321183291.webp"
+  ],
   "featured": false
  },
  {
@@ -979,6 +1466,11 @@
   "category": "gamer",
   "condition": "Novo",
   "image": "/fotos/1706250250483862.webp",
+  "images": [
+   "/fotos/1706250250483862.webp",
+   "/fotos/1706250250483862-2.webp",
+   "/fotos/1706250250483862-3.webp"
+  ],
   "featured": false
  },
  {
@@ -988,6 +1480,12 @@
   "category": "cooling",
   "condition": "Novo",
   "image": "/fotos/1743861833491026.webp",
+  "images": [
+   "/fotos/1743861833491026.webp",
+   "/fotos/1743861833491026-2.webp",
+   "/fotos/1743861833491026-3.webp",
+   "/fotos/1743861833491026-4.webp"
+  ],
   "featured": false
  },
  {
@@ -997,6 +1495,9 @@
   "category": "other",
   "condition": "Novo",
   "image": "/fotos/2123338171892433.webp",
+  "images": [
+   "/fotos/2123338171892433.webp"
+  ],
   "featured": false
  },
  {
@@ -1006,6 +1507,10 @@
   "category": "power",
   "condition": "Novo",
   "image": "/fotos/1685871076202437.webp",
+  "images": [
+   "/fotos/1685871076202437.webp",
+   "/fotos/1685871076202437-2.webp"
+  ],
   "featured": false
  },
  {
@@ -1015,6 +1520,12 @@
   "category": "power",
   "condition": "Novo",
   "image": "/fotos/1589731975924172.webp",
+  "images": [
+   "/fotos/1589731975924172.webp",
+   "/fotos/1589731975924172-2.webp",
+   "/fotos/1589731975924172-3.webp",
+   "/fotos/1589731975924172-4.webp"
+  ],
   "featured": false
  },
  {
@@ -1024,6 +1535,11 @@
   "category": "power",
   "condition": "Novo",
   "image": "/fotos/1049980781151622.webp",
+  "images": [
+   "/fotos/1049980781151622.webp",
+   "/fotos/1049980781151622-2.webp",
+   "/fotos/1049980781151622-3.webp"
+  ],
   "featured": false
  },
  {
@@ -1033,6 +1549,10 @@
   "category": "cooling",
   "condition": "Novo",
   "image": "/fotos/4628346544108295.webp",
+  "images": [
+   "/fotos/4628346544108295.webp",
+   "/fotos/4628346544108295-2.webp"
+  ],
   "featured": false
  },
  {
@@ -1042,6 +1562,12 @@
   "category": "cooling",
   "condition": "Novo",
   "image": "/fotos/1753831969188230.webp",
+  "images": [
+   "/fotos/1753831969188230.webp",
+   "/fotos/1753831969188230-2.webp",
+   "/fotos/1753831969188230-3.webp",
+   "/fotos/1753831969188230-4.webp"
+  ],
   "featured": false
  },
  {
@@ -1051,6 +1577,9 @@
   "category": "cpu",
   "condition": "Usado — estado de novo",
   "image": "/fotos/28632478746442349.webp",
+  "images": [
+   "/fotos/28632478746442349.webp"
+  ],
   "featured": false
  },
  {
@@ -1060,6 +1589,12 @@
   "category": "tools",
   "condition": "Novo",
   "image": "/fotos/1448325700450910.webp",
+  "images": [
+   "/fotos/1448325700450910.webp",
+   "/fotos/1448325700450910-2.webp",
+   "/fotos/1448325700450910-3.webp",
+   "/fotos/1448325700450910-4.webp"
+  ],
   "featured": false
  },
  {
@@ -1069,6 +1604,12 @@
   "category": "gamer",
   "condition": "Novo",
   "image": "/fotos/1366338345180671.webp",
+  "images": [
+   "/fotos/1366338345180671.webp",
+   "/fotos/1366338345180671-2.webp",
+   "/fotos/1366338345180671-3.webp",
+   "/fotos/1366338345180671-4.webp"
+  ],
   "featured": true
  },
  {
@@ -1078,6 +1619,10 @@
   "category": "cooling",
   "condition": "Usado — boas condições",
   "image": "/fotos/1852676678864752.webp",
+  "images": [
+   "/fotos/1852676678864752.webp",
+   "/fotos/1852676678864752-2.webp"
+  ],
   "featured": false
  },
  {
@@ -1087,6 +1632,12 @@
   "category": "power",
   "condition": "Novo",
   "image": "/fotos/1032790976269435.webp",
+  "images": [
+   "/fotos/1032790976269435.webp",
+   "/fotos/1032790976269435-2.webp",
+   "/fotos/1032790976269435-3.webp",
+   "/fotos/1032790976269435-4.webp"
+  ],
   "featured": false
  },
  {
@@ -1096,6 +1647,11 @@
   "category": "cooling",
   "condition": "Novo",
   "image": "/fotos/1645345907155170.webp",
+  "images": [
+   "/fotos/1645345907155170.webp",
+   "/fotos/1645345907155170-2.webp",
+   "/fotos/1645345907155170-3.webp"
+  ],
   "featured": false
  },
  {
@@ -1105,6 +1661,9 @@
   "category": "tools",
   "condition": "Novo",
   "image": "/fotos/2195013224690008.webp",
+  "images": [
+   "/fotos/2195013224690008.webp"
+  ],
   "featured": false
  },
  {
@@ -1114,6 +1673,12 @@
   "category": "tools",
   "condition": "Novo",
   "image": "/fotos/1970019960326410.webp",
+  "images": [
+   "/fotos/1970019960326410.webp",
+   "/fotos/1970019960326410-2.webp",
+   "/fotos/1970019960326410-3.webp",
+   "/fotos/1970019960326410-4.webp"
+  ],
   "featured": false
  },
  {
@@ -1123,6 +1688,9 @@
   "category": "tools",
   "condition": "Usado — estado de novo",
   "image": "/fotos/4817168661873290.webp",
+  "images": [
+   "/fotos/4817168661873290.webp"
+  ],
   "featured": false
  },
  {
@@ -1132,6 +1700,10 @@
   "category": "tools",
   "condition": "Novo",
   "image": "/fotos/2580113232431545.webp",
+  "images": [
+   "/fotos/2580113232431545.webp",
+   "/fotos/2580113232431545-2.webp"
+  ],
   "featured": false
  },
  {
@@ -1141,6 +1713,11 @@
   "category": "gamer",
   "condition": "Novo",
   "image": "/fotos/1599954268270919.webp",
+  "images": [
+   "/fotos/1599954268270919.webp",
+   "/fotos/1599954268270919-2.webp",
+   "/fotos/1599954268270919-3.webp"
+  ],
   "featured": false
  },
  {
@@ -1150,6 +1727,12 @@
   "category": "gamer",
   "condition": "Novo",
   "image": "/fotos/1549498063043149.webp",
+  "images": [
+   "/fotos/1549498063043149.webp",
+   "/fotos/1549498063043149-2.webp",
+   "/fotos/1549498063043149-3.webp",
+   "/fotos/1549498063043149-4.webp"
+  ],
   "featured": false
  },
  {
@@ -1159,6 +1742,9 @@
   "category": "power",
   "condition": "Novo",
   "image": "/fotos/1074226928422758.webp",
+  "images": [
+   "/fotos/1074226928422758.webp"
+  ],
   "featured": false
  },
  {
@@ -1168,6 +1754,9 @@
   "category": "power",
   "condition": "Novo",
   "image": "/fotos/1040844758727216.webp",
+  "images": [
+   "/fotos/1040844758727216.webp"
+  ],
   "featured": false
  },
  {
@@ -1177,6 +1766,12 @@
   "category": "cooling",
   "condition": "Novo",
   "image": "/fotos/4344809412408492.webp",
+  "images": [
+   "/fotos/4344809412408492.webp",
+   "/fotos/4344809412408492-2.webp",
+   "/fotos/4344809412408492-3.webp",
+   "/fotos/4344809412408492-4.webp"
+  ],
   "featured": false
  },
  {
@@ -1186,6 +1781,12 @@
   "category": "gamer",
   "condition": "Novo",
   "image": "/fotos/1420432626676376.webp",
+  "images": [
+   "/fotos/1420432626676376.webp",
+   "/fotos/1420432626676376-2.webp",
+   "/fotos/1420432626676376-3.webp",
+   "/fotos/1420432626676376-4.webp"
+  ],
   "featured": false
  },
  {
@@ -1195,6 +1796,12 @@
   "category": "cooling",
   "condition": "Novo",
   "image": "/fotos/1329486919380999.webp",
+  "images": [
+   "/fotos/1329486919380999.webp",
+   "/fotos/1329486919380999-2.webp",
+   "/fotos/1329486919380999-3.webp",
+   "/fotos/1329486919380999-4.webp"
+  ],
   "featured": false
  },
  {
@@ -1204,6 +1811,12 @@
   "category": "cooling",
   "condition": "Novo",
   "image": "/fotos/3651238368384951.webp",
+  "images": [
+   "/fotos/3651238368384951.webp",
+   "/fotos/3651238368384951-2.webp",
+   "/fotos/3651238368384951-3.webp",
+   "/fotos/3651238368384951-4.webp"
+  ],
   "featured": false
  },
  {
@@ -1213,6 +1826,12 @@
   "category": "storage",
   "condition": "Novo",
   "image": "/fotos/1534700358428238.webp",
+  "images": [
+   "/fotos/1534700358428238.webp",
+   "/fotos/1534700358428238-2.webp",
+   "/fotos/1534700358428238-3.webp",
+   "/fotos/1534700358428238-4.webp"
+  ],
   "featured": false
  },
  {
@@ -1222,6 +1841,10 @@
   "category": "power",
   "condition": "Novo",
   "image": "/fotos/1454862420040853.webp",
+  "images": [
+   "/fotos/1454862420040853.webp",
+   "/fotos/1454862420040853-2.webp"
+  ],
   "featured": false
  },
  {
@@ -1231,6 +1854,11 @@
   "category": "power",
   "condition": "Novo",
   "image": "/fotos/1529070788972556.webp",
+  "images": [
+   "/fotos/1529070788972556.webp",
+   "/fotos/1529070788972556-2.webp",
+   "/fotos/1529070788972556-3.webp"
+  ],
   "featured": false
  },
  {
@@ -1240,6 +1868,12 @@
   "category": "power",
   "condition": "Novo",
   "image": "/fotos/2962175980792457.webp",
+  "images": [
+   "/fotos/2962175980792457.webp",
+   "/fotos/2962175980792457-2.webp",
+   "/fotos/2962175980792457-3.webp",
+   "/fotos/2962175980792457-4.webp"
+  ],
   "featured": false
  },
  {
@@ -1249,6 +1883,10 @@
   "category": "storage",
   "condition": "Novo",
   "image": "/fotos/938395252679723.webp",
+  "images": [
+   "/fotos/938395252679723.webp",
+   "/fotos/938395252679723-2.webp"
+  ],
   "featured": false
  },
  {
@@ -1258,6 +1896,12 @@
   "category": "cpu",
   "condition": "Novo",
   "image": "/fotos/1615797966925496.webp",
+  "images": [
+   "/fotos/1615797966925496.webp",
+   "/fotos/1615797966925496-2.webp",
+   "/fotos/1615797966925496-3.webp",
+   "/fotos/1615797966925496-4.webp"
+  ],
   "featured": false
  },
  {
@@ -1267,6 +1911,10 @@
   "category": "cables",
   "condition": "Novo",
   "image": "/fotos/1627385029167616.webp",
+  "images": [
+   "/fotos/1627385029167616.webp",
+   "/fotos/1627385029167616-2.webp"
+  ],
   "featured": false
  },
  {
@@ -1276,6 +1924,10 @@
   "category": "power",
   "condition": "Novo",
   "image": "/fotos/927845463271756.webp",
+  "images": [
+   "/fotos/927845463271756.webp",
+   "/fotos/927845463271756-2.webp"
+  ],
   "featured": false
  },
  {
@@ -1285,6 +1937,12 @@
   "category": "gamer",
   "condition": "Novo",
   "image": "/fotos/1338442585028386.webp",
+  "images": [
+   "/fotos/1338442585028386.webp",
+   "/fotos/1338442585028386-2.webp",
+   "/fotos/1338442585028386-3.webp",
+   "/fotos/1338442585028386-4.webp"
+  ],
   "featured": false
  },
  {
@@ -1294,6 +1952,9 @@
   "category": "power",
   "condition": "Novo",
   "image": "/fotos/2983145608719339.webp",
+  "images": [
+   "/fotos/2983145608719339.webp"
+  ],
   "featured": false
  },
  {
@@ -1303,6 +1964,10 @@
   "category": "cables",
   "condition": "Novo",
   "image": "/fotos/1026070417129857.webp",
+  "images": [
+   "/fotos/1026070417129857.webp",
+   "/fotos/1026070417129857-2.webp"
+  ],
   "featured": false
  },
  {
@@ -1312,6 +1977,11 @@
   "category": "cables",
   "condition": "Novo",
   "image": "/fotos/1061003249980434.webp",
+  "images": [
+   "/fotos/1061003249980434.webp",
+   "/fotos/1061003249980434-2.webp",
+   "/fotos/1061003249980434-3.webp"
+  ],
   "featured": false
  },
  {
@@ -1321,6 +1991,9 @@
   "category": "cooling",
   "condition": "Novo",
   "image": "/fotos/1646457026839008.webp",
+  "images": [
+   "/fotos/1646457026839008.webp"
+  ],
   "featured": false
  },
  {
@@ -1330,6 +2003,11 @@
   "category": "tools",
   "condition": "Novo",
   "image": "/fotos/2016054325767003.webp",
+  "images": [
+   "/fotos/2016054325767003.webp",
+   "/fotos/2016054325767003-2.webp",
+   "/fotos/2016054325767003-3.webp"
+  ],
   "featured": false
  },
  {
@@ -1339,6 +2017,9 @@
   "category": "cables",
   "condition": "Novo",
   "image": "/fotos/1359437196221783.webp",
+  "images": [
+   "/fotos/1359437196221783.webp"
+  ],
   "featured": false
  },
  {
@@ -1348,6 +2029,10 @@
   "category": "cables",
   "condition": "Novo",
   "image": "/fotos/1111583335186202.webp",
+  "images": [
+   "/fotos/1111583335186202.webp",
+   "/fotos/1111583335186202-2.webp"
+  ],
   "featured": false
  },
  {
@@ -1357,6 +2042,11 @@
   "category": "cooling",
   "condition": "Novo",
   "image": "/fotos/2336747467091290.webp",
+  "images": [
+   "/fotos/2336747467091290.webp",
+   "/fotos/2336747467091290-2.webp",
+   "/fotos/2336747467091290-3.webp"
+  ],
   "featured": false
  },
  {
@@ -1366,6 +2056,10 @@
   "category": "power",
   "condition": "Novo",
   "image": "/fotos/1098306786218856.webp",
+  "images": [
+   "/fotos/1098306786218856.webp",
+   "/fotos/1098306786218856-2.webp"
+  ],
   "featured": false
  },
  {
@@ -1375,6 +2069,9 @@
   "category": "power",
   "condition": "Novo",
   "image": "/fotos/1113736121179757.webp",
+  "images": [
+   "/fotos/1113736121179757.webp"
+  ],
   "featured": false
  },
  {
@@ -1384,6 +2081,9 @@
   "category": "tools",
   "condition": "Novo",
   "image": "/fotos/1104631208758786.webp",
+  "images": [
+   "/fotos/1104631208758786.webp"
+  ],
   "featured": false
  },
  {
@@ -1393,6 +2093,9 @@
   "category": "storage",
   "condition": "Novo",
   "image": "/fotos/1051069470864387.webp",
+  "images": [
+   "/fotos/1051069470864387.webp"
+  ],
   "featured": false
  },
  {
@@ -1402,6 +2105,12 @@
   "category": "storage",
   "condition": "Novo",
   "image": "/fotos/3980690542096677.webp",
+  "images": [
+   "/fotos/3980690542096677.webp",
+   "/fotos/3980690542096677-2.webp",
+   "/fotos/3980690542096677-3.webp",
+   "/fotos/3980690542096677-4.webp"
+  ],
   "featured": false
  },
  {
@@ -1411,6 +2120,9 @@
   "category": "cpu",
   "condition": "Usado — boas condições",
   "image": "/fotos/28298604393129662.webp",
+  "images": [
+   "/fotos/28298604393129662.webp"
+  ],
   "featured": false
  },
  {
@@ -1420,6 +2132,12 @@
   "category": "cables",
   "condition": "Novo",
   "image": "/fotos/3978164285825079.webp",
+  "images": [
+   "/fotos/3978164285825079.webp",
+   "/fotos/3978164285825079-2.webp",
+   "/fotos/3978164285825079-3.webp",
+   "/fotos/3978164285825079-4.webp"
+  ],
   "featured": false
  },
  {
@@ -1429,6 +2147,9 @@
   "category": "cooling",
   "condition": "Novo",
   "image": "/fotos/1710983726823705.webp",
+  "images": [
+   "/fotos/1710983726823705.webp"
+  ],
   "featured": false
  },
  {
@@ -1438,6 +2159,9 @@
   "category": "tools",
   "condition": "Novo",
   "image": "/fotos/932044969364577.webp",
+  "images": [
+   "/fotos/932044969364577.webp"
+  ],
   "featured": false
  },
  {
@@ -1447,6 +2171,9 @@
   "category": "cooling",
   "condition": "Usado — boas condições",
   "image": "/fotos/37957916197185739.webp",
+  "images": [
+   "/fotos/37957916197185739.webp"
+  ],
   "featured": false
  },
  {
@@ -1456,6 +2183,11 @@
   "category": "cables",
   "condition": "Novo",
   "image": "/fotos/1068230772594804.webp",
+  "images": [
+   "/fotos/1068230772594804.webp",
+   "/fotos/1068230772594804-2.webp",
+   "/fotos/1068230772594804-3.webp"
+  ],
   "featured": false
  },
  {
@@ -1465,6 +2197,11 @@
   "category": "tools",
   "condition": "Novo",
   "image": "/fotos/1102871099355982.webp",
+  "images": [
+   "/fotos/1102871099355982.webp",
+   "/fotos/1102871099355982-2.webp",
+   "/fotos/1102871099355982-3.webp"
+  ],
   "featured": false
  },
  {
@@ -1474,6 +2211,9 @@
   "category": "cpu",
   "condition": "Novo",
   "image": "/fotos/1422066883134718.webp",
+  "images": [
+   "/fotos/1422066883134718.webp"
+  ],
   "featured": true
  },
  {
@@ -1483,6 +2223,9 @@
   "category": "tools",
   "condition": "Novo",
   "image": "/fotos/1509944901151701.webp",
+  "images": [
+   "/fotos/1509944901151701.webp"
+  ],
   "featured": false
  },
  {
@@ -1492,6 +2235,9 @@
   "category": "tools",
   "condition": "Novo",
   "image": "/fotos/1224337443199937.webp",
+  "images": [
+   "/fotos/1224337443199937.webp"
+  ],
   "featured": false
  },
  {
@@ -1501,6 +2247,9 @@
   "category": "cooling",
   "condition": "Novo",
   "image": "/fotos/2249508469227084.webp",
+  "images": [
+   "/fotos/2249508469227084.webp"
+  ],
   "featured": false
  },
  {
@@ -1510,6 +2259,10 @@
   "category": "cpu",
   "condition": "Novo",
   "image": "/fotos/949852134822916.webp",
+  "images": [
+   "/fotos/949852134822916.webp",
+   "/fotos/949852134822916-2.webp"
+  ],
   "featured": false
  },
  {
@@ -1519,6 +2272,10 @@
   "category": "cpu",
   "condition": "Novo",
   "image": "/fotos/933301709836097.webp",
+  "images": [
+   "/fotos/933301709836097.webp",
+   "/fotos/933301709836097-2.webp"
+  ],
   "featured": false
  },
  {
@@ -1528,6 +2285,12 @@
   "category": "cpu",
   "condition": "Novo",
   "image": "/fotos/1822576922530597.webp",
+  "images": [
+   "/fotos/1822576922530597.webp",
+   "/fotos/1822576922530597-2.webp",
+   "/fotos/1822576922530597-3.webp",
+   "/fotos/1822576922530597-4.webp"
+  ],
   "featured": false
  },
  {
@@ -1537,6 +2300,10 @@
   "category": "gamer",
   "condition": "Novo",
   "image": "/fotos/3557764127733006.webp",
+  "images": [
+   "/fotos/3557764127733006.webp",
+   "/fotos/3557764127733006-2.webp"
+  ],
   "featured": false
  },
  {
@@ -1546,6 +2313,9 @@
   "category": "other",
   "condition": "Novo",
   "image": "/fotos/2092165408048578.webp",
+  "images": [
+   "/fotos/2092165408048578.webp"
+  ],
   "featured": false
  },
  {
@@ -1555,6 +2325,9 @@
   "category": "power",
   "condition": "Novo",
   "image": "/fotos/1917596799201787.webp",
+  "images": [
+   "/fotos/1917596799201787.webp"
+  ],
   "featured": false
  },
  {
@@ -1564,6 +2337,9 @@
   "category": "power",
   "condition": "Novo",
   "image": "/fotos/1583771120209144.webp",
+  "images": [
+   "/fotos/1583771120209144.webp"
+  ],
   "featured": false
  },
  {
@@ -1573,6 +2349,10 @@
   "category": "cables",
   "condition": "Novo",
   "image": "/fotos/2036113207091290.webp",
+  "images": [
+   "/fotos/2036113207091290.webp",
+   "/fotos/2036113207091290-2.webp"
+  ],
   "featured": false
  },
  {
@@ -1582,6 +2362,12 @@
   "category": "cooling",
   "condition": "Novo",
   "image": "/fotos/1715764556300670.webp",
+  "images": [
+   "/fotos/1715764556300670.webp",
+   "/fotos/1715764556300670-2.webp",
+   "/fotos/1715764556300670-3.webp",
+   "/fotos/1715764556300670-4.webp"
+  ],
   "featured": false
  },
  {
@@ -1591,6 +2377,11 @@
   "category": "cables",
   "condition": "Novo",
   "image": "/fotos/27249581964715862.webp",
+  "images": [
+   "/fotos/27249581964715862.webp",
+   "/fotos/27249581964715862-2.webp",
+   "/fotos/27249581964715862-3.webp"
+  ],
   "featured": false
  },
  {
@@ -1600,6 +2391,9 @@
   "category": "storage",
   "condition": "Novo",
   "image": "/fotos/2014795505675036.webp",
+  "images": [
+   "/fotos/2014795505675036.webp"
+  ],
   "featured": false
  },
  {
@@ -1609,6 +2403,12 @@
   "category": "cables",
   "condition": "Novo",
   "image": "/fotos/2329586884461716.webp",
+  "images": [
+   "/fotos/2329586884461716.webp",
+   "/fotos/2329586884461716-2.webp",
+   "/fotos/2329586884461716-3.webp",
+   "/fotos/2329586884461716-4.webp"
+  ],
   "featured": false
  },
  {
@@ -1618,6 +2418,12 @@
   "category": "cables",
   "condition": "Novo",
   "image": "/fotos/2052861086115953.webp",
+  "images": [
+   "/fotos/2052861086115953.webp",
+   "/fotos/2052861086115953-2.webp",
+   "/fotos/2052861086115953-3.webp",
+   "/fotos/2052861086115953-4.webp"
+  ],
   "featured": false
  },
  {
@@ -1627,6 +2433,9 @@
   "category": "power",
   "condition": "Novo",
   "image": "/fotos/1111227491399806.webp",
+  "images": [
+   "/fotos/1111227491399806.webp"
+  ],
   "featured": false
  },
  {
@@ -1636,6 +2445,9 @@
   "category": "cables",
   "condition": "Novo",
   "image": "/fotos/834263369775327.webp",
+  "images": [
+   "/fotos/834263369775327.webp"
+  ],
   "featured": false
  },
  {
@@ -1645,6 +2457,12 @@
   "category": "storage",
   "condition": "Novo",
   "image": "/fotos/1714419816915296.webp",
+  "images": [
+   "/fotos/1714419816915296.webp",
+   "/fotos/1714419816915296-2.webp",
+   "/fotos/1714419816915296-3.webp",
+   "/fotos/1714419816915296-4.webp"
+  ],
   "featured": false
  },
  {
@@ -1654,6 +2472,9 @@
   "category": "cpu",
   "condition": "Usado – condição razoável",
   "image": "/fotos/1797659178324708.webp",
+  "images": [
+   "/fotos/1797659178324708.webp"
+  ],
   "featured": false
  },
  {
@@ -1663,6 +2484,9 @@
   "category": "storage",
   "condition": "Novo",
   "image": "/fotos/920675710638992.webp",
+  "images": [
+   "/fotos/920675710638992.webp"
+  ],
   "featured": false
  },
  {
@@ -1672,6 +2496,9 @@
   "category": "power",
   "condition": "Novo",
   "image": "/fotos/1559471125953278.webp",
+  "images": [
+   "/fotos/1559471125953278.webp"
+  ],
   "featured": false
  }
 ]

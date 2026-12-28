@@ -155,6 +155,15 @@ def main():
         d = json.load(open(f))
         for it in d.get("data", []):
             imgs[it["listing_id"]] = it.get("image_url")
+    # Todas as fotos de cada anúncio (fetch-listing-photos.py):
+    # {listing_id: [url, ...]}. A foto 1 é a mesma do image_url acima
+    # e vira /fotos/<id>.webp (como antes); as demais viram
+    # /fotos/<id>-2.webp, /fotos/<id>-3.webp... Se o mapa não existir
+    # (ou o anúncio não estiver nele), o produto fica só com a foto 1.
+    photos = {}
+    photos_file = os.path.join(CATALOG, "listing-photos.json")
+    if os.path.exists(photos_file):
+        photos = json.load(open(photos_file))
     by_title = {p["title"]: p for p in prods}
     drop, rename = set(), {}
     for keep_t, drop_t, new_name in MERGE_PAIRS:
@@ -187,6 +196,9 @@ def main():
             "category": cat,
             "condition": p["condition"],
             "image": f"/fotos/{p['id']}.webp",
+            "images": [f"/fotos/{p['id']}.webp"]
+            + [f"/fotos/{p['id']}-{n}.webp"
+               for n in range(2, len(photos.get(p["id"], [])) + 1)],
             "featured": any(f in low for f in FEATURED_FRAGS),
         }
         if note:

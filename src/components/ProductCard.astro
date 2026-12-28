@@ -29,6 +29,7 @@ const waHref = `https://wa.me/5535988230867?text=${encodeURIComponent(waText)}`;
     type="button"
     class="card-photo"
     data-lightbox={product.id}
+    data-images={product.images.join("|")}
     aria-label={`Ampliar foto de ${product.name}`}
   >
     <img
@@ -38,6 +39,9 @@ const waHref = `https://wa.me/5535988230867?text=${encodeURIComponent(waText)}`;
       width="403"
       height="403"
     />
+    {product.images.length > 1 && (
+      <span class="photo-count">{product.images.length} fotos</span>
+    )}
   </button>
   <div class="card-body">
     <div class="card-tags">
@@ -65,9 +69,15 @@ const waHref = `https://wa.me/5535988230867?text=${encodeURIComponent(waText)}`;
     border-radius: var(--radius); overflow: hidden;
     display: flex; flex-direction: column; min-width: 0;
   }
-  .card-photo { padding: 16px; border: 0; background: #0a0f24; cursor: zoom-in; min-width: 0; width: 100%; }
+  .card-photo { position: relative; padding: 16px; border: 0; background: #0a0f24; cursor: zoom-in; min-width: 0; width: 100%; }
   .card-photo img {
     width: 100%; max-width: 100%; height: auto; object-fit: contain; border-radius: 8px; display: block;
+  }
+  .photo-count {
+    position: absolute; right: 24px; bottom: 24px;
+    background: rgba(4, 7, 18, 0.85); color: #fff;
+    font-size: 0.75rem; font-weight: 700; padding: 4px 9px; border-radius: 999px;
+    border: 1px solid var(--border); pointer-events: none;
   }
   .card-body { padding: 14px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
   .card-tags { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }

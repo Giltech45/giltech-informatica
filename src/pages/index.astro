@@ -253,6 +253,26 @@ const updatedAt = new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sa
         overflow: hidden; max-height: 92vh; overflow-y: auto;
       }
       .lightbox-box img { width: 100%; aspect-ratio: 1; object-fit: cover; }
+      .lightbox-photo { position: relative; }
+      .lightbox-nav {
+        position: absolute; top: 50%; transform: translateY(-50%);
+        background: rgba(4, 7, 18, 0.75); color: #fff; border: 1px solid var(--border);
+        border-radius: 50%; width: 40px; height: 40px; font-size: 1.5rem; line-height: 1;
+        cursor: pointer; display: flex; align-items: center; justify-content: center;
+      }
+      .lightbox-prev { left: 10px; }
+      .lightbox-next { right: 10px; }
+      .lightbox-counter {
+        position: absolute; bottom: 10px; right: 12px;
+        background: rgba(4, 7, 18, 0.85); color: #fff;
+        font-size: 0.78rem; font-weight: 700; padding: 4px 10px; border-radius: 999px;
+      }
+      .lightbox-thumbs { display: flex; gap: 8px; padding: 12px 18px 0; overflow-x: auto; }
+      .lightbox-thumbs img {
+        width: 56px; height: 56px; object-fit: cover; border-radius: 8px;
+        cursor: pointer; border: 2px solid transparent; flex-shrink: 0;
+      }
+      .lightbox-thumbs img.active { border-color: var(--gold-2); }
       .lightbox-body { padding: 18px; }
       .lightbox-close {
         position: absolute; top: 14px; right: 16px;
@@ -426,10 +446,16 @@ const updatedAt = new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sa
       </div>
     </footer>
 
-    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Foto ampliada">
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Fotos do produto">
       <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Fechar foto ampliada">×</button>
       <div class="lightbox-box">
-        <img id="lightbox-img" src="" alt="" />
+        <div class="lightbox-photo">
+          <img id="lightbox-img" src="" alt="" />
+          <button type="button" class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Foto anterior">‹</button>
+          <button type="button" class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Próxima foto">›</button>
+          <span class="lightbox-counter" id="lightbox-counter"></span>
+        </div>
+        <div class="lightbox-thumbs" id="lightbox-thumbs"></div>
         <div class="lightbox-body">
           <div class="card-tags">
             <span class="badge badge-new" id="lightbox-badge">Novo</span>
@@ -496,7 +522,8 @@ const updatedAt = new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sa
         applyFilters();
       });
 
-      // lightbox
+      // lightbox (galeria: todas as fotos do anúncio, com setas,
+      // contador "1 de N" e miniaturas — 28/12/2026)
       const lightbox = document.getElementById("lightbox");
       const lbImg = document.getElementById("lightbox-img");
       const lbName = document.getElementById("lightbox-name");
@@ -504,6 +531,25 @@ const updatedAt = new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sa
       const lbNote = document.getElementById("lightbox-note");
       const lbPrice = document.getElementById("lightbox-price");
       const lbWa = document.getElementById("lightbox-wa");
+      const lbPrev = document.getElementById("lightbox-prev");
+      const lbNext = document.getElementById("lightbox-next");
+      const lbCounter = document.getElementById("lightbox-counter");
+      const lbThumbs = document.getElementById("lightbox-thumbs");
+      let lbImages = [];
+      let lbIndex = 0;
+
+      function showLbImage(i) {
+        if (!lbImages.length) return;
+        lbIndex = (i + lbImages.length) % lbImages.length;
+        lbImg.src = lbImages[lbIndex];
+        const multi = lbImages.length > 1;
+        lbCounter.textContent = multi ? `${lbIndex + 1} de ${lbImages.length}` : "";
+        lbCounter.style.display = multi ? "" : "none";
+        lbPrev.style.display = multi ? "" : "none";
+        lbNext.style.display = multi ? "" : "none";
+        lbThumbs.querySelectorAll("img").forEach((t, j) =>
+          t.classList.toggle("active", j === lbIndex));
+      }
 
       document.addEventListener("click", (e) => {
         const trigger = e.target.closest("[data-lightbox]");
@@ -514,8 +560,22 @@ const updatedAt = new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sa
         const price = card.querySelector(".card-price").textContent;
         const badge = card.querySelector(".badge");
         const noteEl = card.querySelector(".card-note");
-        lbImg.src = img.src;
+        lbImages = (trigger.dataset.images || img.src).split("|").filter(Boolean);
         lbImg.alt = name;
+        lbThumbs.innerHTML = "";
+        lbImages.forEach((src, j) => {
+          const t = document.createElement("img");
+          t.src = src;
+          t.alt = `${name} — foto ${j + 1}`;
+          t.loading = "lazy";
+          t.addEventListener("click", (ev) => {
+            ev.stopPropagation();
+            showLbImage(j);
+          });
+          lbThumbs.appendChild(t);
+        });
+        lbThumbs.style.display = lbImages.length > 1 ? "" : "none";
+        showLbImage(0);
         lbName.textContent = name;
         lbBadge.textContent = badge.textContent;
         lbBadge.className = "badge " + (badge.classList.contains("badge-new") ? "badge-new" : "badge-used");
@@ -536,11 +596,22 @@ const updatedAt = new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sa
         document.body.style.overflow = "";
       }
       document.getElementById("lightbox-close").addEventListener("click", closeLightbox);
+      lbPrev.addEventListener("click", (e) => {
+        e.stopPropagation();
+        showLbImage(lbIndex - 1);
+      });
+      lbNext.addEventListener("click", (e) => {
+        e.stopPropagation();
+        showLbImage(lbIndex + 1);
+      });
       lightbox.addEventListener("click", (e) => {
         if (e.target === lightbox) closeLightbox();
       });
       document.addEventListener("keydown", (e) => {
         if (e.key === "Escape") closeLightbox();
+        if (!lightbox.classList.contains("open")) return;
+        if (e.key === "ArrowLeft") showLbImage(lbIndex - 1);
+        if (e.key === "ArrowRight") showLbImage(lbIndex + 1);
       });
     </script>
   </body>
