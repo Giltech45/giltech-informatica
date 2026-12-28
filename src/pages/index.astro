@@ -272,12 +272,6 @@ const updatedAt = new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sa
         background: rgba(4, 7, 18, 0.85); color: #fff;
         font-size: 0.78rem; font-weight: 700; padding: 4px 10px; border-radius: 999px;
       }
-      .lightbox-thumbs { display: flex; gap: 8px; padding: 12px 18px 0; overflow-x: auto; }
-      .lightbox-thumbs img {
-        width: 56px; height: 56px; object-fit: cover; border-radius: 8px;
-        cursor: pointer; border: 2px solid transparent; flex-shrink: 0;
-      }
-      .lightbox-thumbs img.active { border-color: var(--gold-2); }
       .lightbox-body { padding: 18px; }
       .lightbox-close {
         position: absolute; top: 14px; right: 16px;
@@ -460,7 +454,6 @@ const updatedAt = new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sa
           <button type="button" class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Próxima foto">›</button>
           <span class="lightbox-counter" id="lightbox-counter"></span>
         </div>
-        <div class="lightbox-thumbs" id="lightbox-thumbs"></div>
         <div class="lightbox-body">
           <div class="card-tags">
             <span class="badge badge-new" id="lightbox-badge">Novo</span>
@@ -539,7 +532,6 @@ const updatedAt = new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sa
       const lbPrev = document.getElementById("lightbox-prev");
       const lbNext = document.getElementById("lightbox-next");
       const lbCounter = document.getElementById("lightbox-counter");
-      const lbThumbs = document.getElementById("lightbox-thumbs");
       let lbImages = [];
       let lbIndex = 0;
 
@@ -552,8 +544,6 @@ const updatedAt = new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sa
         lbCounter.style.display = multi ? "" : "none";
         lbPrev.style.display = multi ? "" : "none";
         lbNext.style.display = multi ? "" : "none";
-        lbThumbs.querySelectorAll("img").forEach((t, j) =>
-          t.classList.toggle("active", j === lbIndex));
       }
 
       document.addEventListener("click", (e) => {
@@ -567,19 +557,6 @@ const updatedAt = new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sa
         const noteEl = card.querySelector(".card-note");
         lbImages = (trigger.dataset.images || img.src).split("|").filter(Boolean);
         lbImg.alt = name;
-        lbThumbs.innerHTML = "";
-        lbImages.forEach((src, j) => {
-          const t = document.createElement("img");
-          t.src = src;
-          t.alt = `${name} — foto ${j + 1}`;
-          t.loading = "lazy";
-          t.addEventListener("click", (ev) => {
-            ev.stopPropagation();
-            showLbImage(j);
-          });
-          lbThumbs.appendChild(t);
-        });
-        lbThumbs.style.display = lbImages.length > 1 ? "" : "none";
         showLbImage(0);
         lbName.textContent = name;
         lbBadge.textContent = badge.textContent;
