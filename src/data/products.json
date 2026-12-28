@@ -149,19 +149,6 @@
   "featured": true
  },
  {
-  "id": "1743402800836936",
-  "name": "SSD Sata 64gb KinRam Novo e Lacrado",
-  "price": 95,
-  "category": "storage",
-  "condition": "Novo",
-  "image": "/fotos/1743402800836936.webp",
-  "images": [
-   "/fotos/1743402800836936.webp",
-   "/fotos/1743402800836936-2.webp"
-  ],
-  "featured": false
- },
- {
   "id": "1700120024803448",
   "name": "Notebook Samsung c/ Intel Core i3 6006u, 4gb de Memória RAM DDR4 e SSD de 120gb Novo Super Rápido!",
   "price": 829,
