@@ -252,7 +252,12 @@ const updatedAt = new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sa
         border-radius: var(--radius); max-width: 520px; width: 100%;
         overflow: hidden; max-height: 92vh; overflow-y: auto;
       }
-      .lightbox-box img { width: 100%; aspect-ratio: 1; object-fit: cover; }
+      /* Foto ampliada: sem proporção fixa e sem cortar — cada foto aparece
+         inteira no seu formato original (a versão quadrada com
+         aspect-ratio: 1 + cover esticava/cortava as fotos em retrato,
+         bug reportado em 28/12/2026). As miniaturas têm regra própria
+         abaixo (56px, cover), que vence esta por vir depois. */
+      .lightbox-box img { width: 100%; height: auto; object-fit: contain; }
       .lightbox-photo { position: relative; }
       .lightbox-nav {
         position: absolute; top: 50%; transform: translateY(-50%);
