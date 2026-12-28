@@ -905,7 +905,7 @@
  },
  {
   "id": "3767899313349499",
-  "name": "Air Cooler Para Processador Gamer Ninja Hayate X2, 90mm",
+  "name": "Air Cooler Para Processador Gamer Ninja Hayate X2 ARGB, 90mm",
   "price": 49,
   "category": "cooling",
   "condition": "Novo",
@@ -960,6 +960,21 @@
    "/fotos/1397073595090345-2.webp",
    "/fotos/1397073595090345-3.webp",
    "/fotos/1397073595090345-4.webp"
+  ],
+  "featured": false
+ },
+ {
+  "id": "1074819288428631",
+  "name": "Air Cooler Para Processador Gamer Ninja Hayate X2, 90mm",
+  "price": 49,
+  "category": "cooling",
+  "condition": "Novo",
+  "image": "/fotos/1074819288428631.webp",
+  "images": [
+   "/fotos/1074819288428631.webp",
+   "/fotos/1074819288428631-2.webp",
+   "/fotos/1074819288428631-3.webp",
+   "/fotos/1074819288428631-4.webp"
   ],
   "featured": false
  },

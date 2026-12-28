@@ -13,7 +13,7 @@ import json, glob, re, os, sys
 CATALOG = os.path.expanduser("~/workspace/giltech/catalog")
 OUT = os.path.expanduser("~/workspace/giltech/site-astro/src/data/products.json")
 
-TARGETS = {"cpu": 18, "storage": 18, "cooling": 37, "gamer": 28,
+TARGETS = {"cpu": 18, "storage": 18, "cooling": 38, "gamer": 28,
            "cables": 29, "power": 24, "tools": 22, "other": 9}
 
 # 13 destaques da loja (por fragmento de título)
@@ -34,10 +34,11 @@ NOTES = {
 }
 
 # (título a manter, título a descartar, nome consolidado ou None p/ manter o 1º)
+# O par do Hayate X2 saiu em 28/12/2026: o X2 ARGB e o X2 preto são
+# DUAS versões diferentes do mesmo modelo (o dono vende as duas) — não
+# são duplicatas. Antes o merge descartava o preto e renomeava o ARGB
+# para "X2" sem o ARGB no título, por isso o site mostrava só um X2.
 MERGE_PAIRS = [
-    ("Air Cooler Para Processador Gamer Ninja Hayate X2 ARGB, 90mm",
-     "Air Cooler Para Processador Gamer Ninja Hayate X2, 90mm",
-     "Air Cooler Para Processador Gamer Ninja Hayate X2, 90mm"),
     ("Filtro de Linha DPS ICLAMPER Energia 5 Tomadas, 127/220 volts, LCF, 1M, Black, Bivolt",
      "Filtro de Linha DPS ICLAMPER Energia 5 Tomadas, 127/220 volts, LCF, 1M, Transparente, Bivolt",
      "Filtro de Linha DPS ICLAMPER Energia 5 Tomadas, 127/220 volts, LCF, 1M, Bivolt"),
