@@ -123,8 +123,10 @@ const updatedAt = new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sa
       .hero { padding: 28px 0 40px; }
       .hero-logo {
         width: 100%; height: auto; display: block;
-        border-radius: var(--radius); border: 1px solid var(--border);
+        border: none; border-radius: 0;
         margin-bottom: 26px;
+        -webkit-mask-image: radial-gradient(115% 115% at 50% 50%, #000 78%, transparent 100%);
+        mask-image: radial-gradient(115% 115% at 50% 50%, #000 78%, transparent 100%);
       }
       .hero-grid {
         display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 28px; align-items: start;
