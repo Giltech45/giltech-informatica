@@ -5,6 +5,7 @@ export interface Product {
   category: string;
   condition: string;
   image: string;
+  images: string[];
   featured: boolean;
   note?: string;
 }
