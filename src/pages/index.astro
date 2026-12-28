@@ -240,51 +240,6 @@ const updatedAt = new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sa
       footer p { margin: 0 0 12px; color: var(--muted); max-width: 520px; }
       footer .fineprint { font-size: 0.85rem; color: var(--muted); margin-top: 24px; }
 
-      /* ---------- lightbox ---------- */
-      .lightbox {
-        position: fixed; inset: 0; z-index: 100; display: none;
-        background: rgba(4, 7, 18, 0.92);
-        align-items: center; justify-content: center; padding: 20px;
-      }
-      .lightbox.open { display: flex; }
-      .lightbox-box {
-        background: var(--card); border: 1px solid var(--border);
-        border-radius: var(--radius); max-width: 520px; width: 100%;
-        overflow: hidden; max-height: 92vh; overflow-y: auto;
-      }
-      /* Foto ampliada: sem proporção fixa e sem cortar — cada foto aparece
-         inteira no seu formato original (a versão quadrada com
-         aspect-ratio: 1 + cover esticava/cortava as fotos em retrato,
-         bug reportado em 28/12/2026). As miniaturas têm regra própria
-         abaixo (56px, cover), que vence esta por vir depois. */
-      .lightbox-box img { width: 100%; height: auto; object-fit: contain; }
-      .lightbox-photo { position: relative; }
-      .lightbox-nav {
-        position: absolute; top: 50%; transform: translateY(-50%);
-        background: rgba(4, 7, 18, 0.75); color: #fff; border: 1px solid var(--border);
-        border-radius: 50%; width: 40px; height: 40px; font-size: 1.5rem; line-height: 1;
-        cursor: pointer; display: flex; align-items: center; justify-content: center;
-      }
-      .lightbox-prev { left: 10px; }
-      .lightbox-next { right: 10px; }
-      .lightbox-counter {
-        position: absolute; bottom: 10px; right: 12px;
-        background: rgba(4, 7, 18, 0.85); color: #fff;
-        font-size: 0.78rem; font-weight: 700; padding: 4px 10px; border-radius: 999px;
-      }
-      .lightbox-thumbs { display: flex; gap: 8px; padding: 12px 18px 0; overflow-x: auto; }
-      .lightbox-thumbs img {
-        width: 56px; height: 56px; object-fit: cover; border-radius: 8px;
-        cursor: pointer; border: 2px solid transparent; flex-shrink: 0;
-      }
-      .lightbox-thumbs img.active { border-color: var(--gold-2); }
-      .lightbox-body { padding: 18px; }
-      .lightbox-close {
-        position: absolute; top: 14px; right: 16px;
-        background: var(--navy-3); color: #fff; border: 1px solid var(--border);
-        border-radius: 50%; width: 42px; height: 42px; font-size: 1.3rem;
-        cursor: pointer;
-      }
     </style>
   </head>
   <body>
@@ -451,30 +406,6 @@ const updatedAt = new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sa
       </div>
     </footer>
 
-    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Fotos do produto">
-      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Fechar foto ampliada">×</button>
-      <div class="lightbox-box">
-        <div class="lightbox-photo">
-          <img id="lightbox-img" src="" alt="" />
-          <button type="button" class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Foto anterior">‹</button>
-          <button type="button" class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Próxima foto">›</button>
-          <span class="lightbox-counter" id="lightbox-counter"></span>
-        </div>
-        <div class="lightbox-thumbs" id="lightbox-thumbs"></div>
-        <div class="lightbox-body">
-          <div class="card-tags">
-            <span class="badge badge-new" id="lightbox-badge">Novo</span>
-          </div>
-          <h3 class="card-name" id="lightbox-name" style="margin-top:8px"></h3>
-          <p class="card-note" id="lightbox-note" style="display:none"></p>
-          <p class="card-price" id="lightbox-price"></p>
-          <a class="btn btn-whats" id="lightbox-wa" href="#" target="_blank" rel="noopener" style="width:100%;margin-top:10px">
-            Pedir no WhatsApp
-          </a>
-        </div>
-      </div>
-    </div>
-
     <script>
       const grid = document.getElementById("catalog-grid");
       const cards = Array.from(grid.querySelectorAll(".card"));
@@ -527,97 +458,6 @@ const updatedAt = new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sa
         applyFilters();
       });
 
-      // lightbox (galeria: todas as fotos do anúncio, com setas,
-      // contador "1 de N" e miniaturas — 28/12/2026)
-      const lightbox = document.getElementById("lightbox");
-      const lbImg = document.getElementById("lightbox-img");
-      const lbName = document.getElementById("lightbox-name");
-      const lbBadge = document.getElementById("lightbox-badge");
-      const lbNote = document.getElementById("lightbox-note");
-      const lbPrice = document.getElementById("lightbox-price");
-      const lbWa = document.getElementById("lightbox-wa");
-      const lbPrev = document.getElementById("lightbox-prev");
-      const lbNext = document.getElementById("lightbox-next");
-      const lbCounter = document.getElementById("lightbox-counter");
-      const lbThumbs = document.getElementById("lightbox-thumbs");
-      let lbImages = [];
-      let lbIndex = 0;
-
-      function showLbImage(i) {
-        if (!lbImages.length) return;
-        lbIndex = (i + lbImages.length) % lbImages.length;
-        lbImg.src = lbImages[lbIndex];
-        const multi = lbImages.length > 1;
-        lbCounter.textContent = multi ? `${lbIndex + 1} de ${lbImages.length}` : "";
-        lbCounter.style.display = multi ? "" : "none";
-        lbPrev.style.display = multi ? "" : "none";
-        lbNext.style.display = multi ? "" : "none";
-        lbThumbs.querySelectorAll("img").forEach((t, j) =>
-          t.classList.toggle("active", j === lbIndex));
-      }
-
-      document.addEventListener("click", (e) => {
-        const trigger = e.target.closest("[data-lightbox]");
-        if (!trigger) return;
-        const card = trigger.closest(".card");
-        const img = card.querySelector(".card-photo img");
-        const name = card.querySelector(".card-name").textContent;
-        const price = card.querySelector(".card-price").textContent;
-        const badge = card.querySelector(".badge");
-        const noteEl = card.querySelector(".card-note");
-        lbImages = (trigger.dataset.images || img.src).split("|").filter(Boolean);
-        lbImg.alt = name;
-        lbThumbs.innerHTML = "";
-        lbImages.forEach((src, j) => {
-          const t = document.createElement("img");
-          t.src = src;
-          t.alt = `${name} — foto ${j + 1}`;
-          t.loading = "lazy";
-          t.addEventListener("click", (ev) => {
-            ev.stopPropagation();
-            showLbImage(j);
-          });
-          lbThumbs.appendChild(t);
-        });
-        lbThumbs.style.display = lbImages.length > 1 ? "" : "none";
-        showLbImage(0);
-        lbName.textContent = name;
-        lbBadge.textContent = badge.textContent;
-        lbBadge.className = "badge " + (badge.classList.contains("badge-new") ? "badge-new" : "badge-used");
-        if (noteEl) {
-          lbNote.textContent = noteEl.textContent;
-          lbNote.style.display = "";
-        } else {
-          lbNote.style.display = "none";
-        }
-        lbPrice.textContent = price;
-        lbWa.href = card.querySelector(".btn-whats").href;
-        lightbox.classList.add("open");
-        document.body.style.overflow = "hidden";
-      });
-
-      function closeLightbox() {
-        lightbox.classList.remove("open");
-        document.body.style.overflow = "";
-      }
-      document.getElementById("lightbox-close").addEventListener("click", closeLightbox);
-      lbPrev.addEventListener("click", (e) => {
-        e.stopPropagation();
-        showLbImage(lbIndex - 1);
-      });
-      lbNext.addEventListener("click", (e) => {
-        e.stopPropagation();
-        showLbImage(lbIndex + 1);
-      });
-      lightbox.addEventListener("click", (e) => {
-        if (e.target === lightbox) closeLightbox();
-      });
-      document.addEventListener("keydown", (e) => {
-        if (e.key === "Escape") closeLightbox();
-        if (!lightbox.classList.contains("open")) return;
-        if (e.key === "ArrowLeft") showLbImage(lbIndex - 1);
-        if (e.key === "ArrowRight") showLbImage(lbIndex + 1);
-      });
     </script>
   </body>
 </html>
