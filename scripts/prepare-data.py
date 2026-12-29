@@ -30,7 +30,6 @@ FEATURED_FRAGS = [
 
 # observação opcional por produto (fragmento -> texto)
 NOTES = {
-    "mini extensão reforçada": "Suporta até 10A",
 }
 
 # (título a manter, título a descartar, nome consolidado ou None p/ manter o 1º)
