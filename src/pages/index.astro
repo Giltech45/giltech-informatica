@@ -483,13 +483,39 @@ const updatedAt = new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sa
         return "R$ " + Number(v).toLocaleString("pt-BR");
       }
 
+      // Busca por palavras (29/12/2026): normaliza o texto (minúsculas e
+      // sem acento) e exige que CADA palavra digitada apareça em alguma
+      // parte do nome do produto ou da categoria, em qualquer ordem —
+      // "ssd 120gb" acha "SSD Sata 120gb ...", "placa mae" acha
+      // "Placa-mãe" e a ordem das palavras não importa. Antes
+      // a busca exigia a frase inteira como um trecho só do título.
+      function normText(s) {
+        return String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+      }
+      // Número solto e curto (ex.: "5") só vale como palavra inteira, para
+      // "ryzen 5" não trazer Ryzen 7 por causa do "5ghz" no título. O
+      // resto vale como parte da palavra: "120" acha "120gb", "ssd" acha
+      // "ssd" em qualquer lugar do nome.
+      function wordMatches(hay, w) {
+        if (/^\d{1,2}$/.test(w)) {
+          return hay.split(/\s+/).some((t) => t.replace(/^[^a-z0-9]+|[^a-z0-9]+$/g, "") === w);
+        }
+        return hay.includes(w);
+      }
+      // Texto buscável de cada cartão (nome + categoria), normalizado uma
+      // só vez na carga da página.
+      const cardText = cards.map((card) =>
+        normText(card.dataset.name + " " + (card.dataset.catname || ""))
+      );
+
       function applyFilters() {
-        const q = searchInput.value.trim().toLowerCase();
+        const words = normText(searchInput.value).split(/\s+/).filter(Boolean);
         let shown = 0;
         const visible = [];
-        for (const card of cards) {
+        for (let i = 0; i < cards.length; i++) {
+          const card = cards[i];
           const okCat = activeCat === "all" || card.dataset.cat === activeCat;
-          const okQ = !q || card.dataset.name.includes(q);
+          const okQ = words.length === 0 || words.every((w) => wordMatches(cardText[i], w));
           const show = okCat && okQ;
           card.style.display = show ? "" : "none";
           if (show) { shown++; visible.push(card); }
