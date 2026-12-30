@@ -11,11 +11,6 @@ for (const p of products) counts[p.category] = (counts[p.category] ?? 0) + 1;
 const waGeral =
   "https://wa.me/5535988230867?text=" +
   encodeURIComponent("Olá, Giltech! Vim pelo site e quero saber mais sobre os produtos.");
-const waOrcamento =
-  "https://wa.me/5535988230867?text=" +
-  encodeURIComponent(
-    "Olá, Giltech! Vim pelo site e quero um orçamento para montar meu PC gamer. Pode me ajudar?"
-  );
 const waRyzen5 =
   "https://wa.me/5535988230867?text=" +
   encodeURIComponent(
@@ -33,10 +28,10 @@ const updatedAt = new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sa
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Giltech Informática — Peças de computador e PCs gamer em Varginha, MG</title>
+    <title>Giltech Informática — Peças de computador e suprimentos para informática em Varginha, MG</title>
     <meta
       name="description"
-      content="Peças de computador e PCs gamer em Varginha, MG. Processadores Ryzen, placas-mãe, SSDs, water coolers, controles, mouses e muito mais — com preço na tela e atendimento direto no WhatsApp."
+      content="Peças de computador e suprimentos para informática em Varginha, MG. Processadores Ryzen, placas-mãe, SSDs, water coolers, controles, mouses e muito mais — com preço na tela e atendimento direto no WhatsApp."
     />
     <link rel="icon" href="/logo.jpg" />
     <style>
@@ -185,29 +180,21 @@ const updatedAt = new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sa
       section h2 { margin: 0 0 6px; font-size: 1.6rem; color: #0f172a; }
       section h2 em { font-style: normal; color: var(--orange); }
       .sub { color: var(--muted); margin: 0 0 22px; }
-      #pc-gamer { background: linear-gradient(135deg, #0a1128, #131f4a); }
+      #compramos-ryzen { background: linear-gradient(135deg, #0a1128, #131f4a); }
 
       /* ---------- grade de produtos ---------- */
       .grid {
         display: grid; row-gap: 44px; column-gap: 3cm;
         grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
       }
-      /* ---------- PC gamer ---------- */
+      /* ---------- Compramos Ryzen 5 ---------- */
       .pc-box {
         background: var(--card); border: 1px solid var(--border);
         border-radius: var(--radius); padding: 26px;
         border-top: 4px solid var(--orange);
       }
-      .pc-box ul { margin: 0 0 18px; padding-left: 20px; }
-      .pc-box li { margin-bottom: 6px; }
-      .pc-eyebrow {
-        display: inline-block; margin: 0 0 10px; padding: 4px 12px;
-        background: var(--orange); color: #fff; font-size: 0.78rem;
-        font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase;
-        border-radius: 999px;
-      }
       .buyback {
-        margin-top: 22px; border: 1px dashed var(--gold);
+        margin-top: 0; border: 1px dashed var(--gold);
         border-radius: var(--radius); padding: 20px;
         background: rgba(212, 175, 55, 0.06);
       }
@@ -322,7 +309,6 @@ const updatedAt = new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sa
           <span>Informática · Varginha MG</span>
         </a>
         <nav class="topnav" aria-label="Navegação principal">
-          <a href="#pc-gamer">PC Gamer</a>
           <a href="#catalogo">Catálogo</a>
           <a href="#como-comprar">Como comprar</a>
         </nav>
@@ -335,7 +321,7 @@ const updatedAt = new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sa
           <img class="hero-logo" src="/logo.jpg" alt="Giltech Informática — Venda de Peças de Informática e Computador Gamer" />
           <div class="hero-grid">
             <div>
-              <h1>Peças de computador e <em>PCs gamer</em> em Varginha</h1>
+              <h1>Peças de computador e <em>suprimentos para informática</em> em Varginha</h1>
               <p class="lead">
                 Processadores Ryzen, placas-mãe, SSDs, water coolers, controles, mouses e
                 muito mais — com preço na tela e atendimento direto no WhatsApp. Achou o que
@@ -361,23 +347,9 @@ const updatedAt = new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sa
         </div>
       </section>
 
-      <section id="pc-gamer">
+      <section id="compramos-ryzen">
         <div class="wrap">
           <div class="pc-box">
-            <p class="pc-eyebrow">Monte seu PC</p>
-            <h2>Seu PC gamer montado do seu jeito</h2>
-            <p class="sub">
-              Montamos ou fazemos upgrade do seu PC conforme o seu orçamento e os jogos que
-              você quer rodar — com peças do nosso catálogo e atendimento direto no WhatsApp.
-            </p>
-            <ul>
-              <li>Montagem conforme o seu bolso e os jogos que você quer rodar</li>
-              <li>Upgrade de SSD, memória, processador e refrigeração</li>
-              <li>Atendimento direto no WhatsApp para tirar dúvidas e fechar o pedido</li>
-            </ul>
-            <a class="btn btn-whats" href={waOrcamento} target="_blank" rel="noopener">
-              Pedir orçamento do meu PC
-            </a>
             <div class="buyback">
               <h3>Tem um Ryzen 5 parado? A gente compra!</h3>
               <p>
