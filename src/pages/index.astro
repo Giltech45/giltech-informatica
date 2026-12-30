@@ -4,6 +4,7 @@ import { CATS, type Product } from "../data/products";
 import ProductCard from "../components/ProductCard.astro";
 
 const products = productsData as Product[];
+const featured = products.filter((p) => p.featured);
 const counts: Record<string, number> = {};
 for (const p of products) counts[p.category] = (counts[p.category] ?? 0) + 1;
 
@@ -46,14 +47,16 @@ const updatedAt = new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sa
         --gold: #d4af37;
         --gold-2: #f0c94f;
         --gold-soft: #e8c15a;
-        --text: #eef1f8;
-        --muted: #aab3cc;
+        --orange: #ee4d2d;
+        --bg: #f4f6fb;
+        --text: #0f172a;
+        --muted: #64748b;
         --green: #25d366;
         --green-dark: #1da851;
         --cyan: #22d3ee;
         --amber: #f59e0b;
-        --card: #101a3d;
-        --border: #22306b;
+        --card: #ffffff;
+        --border: #e2e8f0;
         --radius: 14px;
       }
       * { box-sizing: border-box; }
@@ -61,7 +64,7 @@ const updatedAt = new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sa
       body {
         margin: 0;
         font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
-        background: var(--navy);
+        background: var(--bg);
         color: var(--text);
         line-height: 1.55;
       }
@@ -95,10 +98,10 @@ const updatedAt = new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sa
         display: block; font-size: 1.35rem; letter-spacing: 0.08em;
         color: var(--gold-2);
       }
-      .brand span { font-size: 0.8rem; color: var(--muted); }
+      .brand span { font-size: 0.8rem; color: #aab3cc; }
       .topnav { display: flex; gap: 18px; margin-left: auto; }
       .topnav a {
-        color: var(--text); text-decoration: none; font-size: 0.95rem;
+        color: #eef1f8; text-decoration: none; font-size: 0.95rem;
         opacity: 0.9;
       }
       .topnav a:hover { color: var(--gold-2); }
@@ -114,13 +117,21 @@ const updatedAt = new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sa
       .btn-whats:hover { background: var(--green-dark); color: #fff; }
       .btn-ghost {
         background: transparent; color: var(--text);
-        border-color: var(--gold);
+        border-color: #94a3b8;
       }
-      .btn-ghost:hover { background: rgba(212, 175, 55, 0.12); }
+      .btn-ghost:hover { background: rgba(10, 17, 40, 0.06); }
+      .hero .btn-ghost {
+        color: #fff; border-color: var(--gold);
+      }
+      .hero .btn-ghost:hover { background: rgba(212, 175, 55, 0.12); }
       .btn-small { padding: 8px 14px; font-size: 0.9rem; }
 
-      /* ---------- hero ---------- */
-      .hero { padding: 28px 0 40px; }
+      /* ---------- hero (faixa escura sobre o fundo claro) ---------- */
+      .hero {
+        padding: 28px 0 40px;
+        background: linear-gradient(135deg, #0a1128, #22306b);
+        color: #fff;
+      }
       .hero-logo {
         width: 100%; height: auto; display: block;
         border: none; border-radius: 0;
@@ -137,29 +148,52 @@ const updatedAt = new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sa
         color: #fff;
       }
       .hero h1 em { font-style: normal; color: var(--gold-2); }
-      .hero p.lead { color: var(--muted); font-size: 1.08rem; margin: 0 0 20px; }
+      .hero p.lead { color: #c7d0e8; font-size: 1.08rem; margin: 0 0 20px; }
       .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 20px; }
       .chips { display: flex; gap: 8px; flex-wrap: wrap; list-style: none; margin: 0; padding: 0; }
       .chips li {
-        border: 1px solid var(--border); background: var(--navy-2);
-        border-radius: 999px; padding: 6px 12px; font-size: 0.86rem; color: var(--muted);
+        border: 1px solid rgba(255, 255, 255, 0.25); background: rgba(255, 255, 255, 0.06);
+        border-radius: 999px; padding: 6px 12px; font-size: 0.86rem; color: #c7d0e8;
       }
       .howto {
-        background: var(--navy-2); border: 1px solid var(--border);
+        background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.14);
         border-radius: var(--radius); padding: 20px 22px;
       }
       .howto h2 { margin: 0 0 12px; font-size: 1.15rem; color: var(--gold-2); }
       .howto ol { margin: 0 0 14px; padding-left: 20px; }
-      .howto li { margin-bottom: 8px; }
+      .howto li { margin-bottom: 8px; color: #dbe2f0; }
       .howto .wa-line { font-weight: 700; color: #fff; }
       .howto .wa-line a { color: var(--green); text-decoration: none; }
 
+      /* ---------- faixa de confiança ---------- */
+      .trust-strip {
+        background: #fff; border-bottom: 1px solid var(--border);
+        padding: 13px 0;
+      }
+      .trust-list {
+        display: flex; gap: 8px 26px; flex-wrap: wrap;
+        list-style: none; margin: 0; padding: 0;
+      }
+      .trust-list li { font-size: 0.92rem; font-weight: 600; color: #334155; }
+      .trust-check { color: #16a34a; font-weight: 800; margin-right: 6px; }
+
+      /* ---------- botão flutuante de WhatsApp ---------- */
+      .wa-float {
+        position: fixed; right: 18px; bottom: 18px; z-index: 60;
+        width: 56px; height: 56px; border-radius: 50%;
+        background: var(--green); display: flex;
+        align-items: center; justify-content: center;
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.28);
+      }
+      .wa-float:hover { background: var(--green-dark); }
+      .wa-float svg { width: 30px; height: 30px; fill: #062b16; }
+
       /* ---------- seções ---------- */
       section { padding: 36px 0; }
-      section h2 { margin: 0 0 6px; font-size: 1.6rem; color: #fff; }
-      section h2 em { font-style: normal; color: var(--gold-2); }
+      section h2 { margin: 0 0 6px; font-size: 1.6rem; color: #0f172a; }
+      section h2 em { font-style: normal; color: var(--orange); }
       .sub { color: var(--muted); margin: 0 0 22px; }
-      #pc-gamer { background: var(--navy-2); }
+      #pc-gamer { background: linear-gradient(135deg, #0a1128, #131f4a); }
 
       /* ---------- grade de produtos ---------- */
       .grid {
@@ -170,15 +204,22 @@ const updatedAt = new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sa
       .pc-box {
         background: var(--card); border: 1px solid var(--border);
         border-radius: var(--radius); padding: 26px;
+        border-top: 4px solid var(--orange);
       }
       .pc-box ul { margin: 0 0 18px; padding-left: 20px; }
       .pc-box li { margin-bottom: 6px; }
+      .pc-eyebrow {
+        display: inline-block; margin: 0 0 10px; padding: 4px 12px;
+        background: var(--orange); color: #fff; font-size: 0.78rem;
+        font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase;
+        border-radius: 999px;
+      }
       .buyback {
         margin-top: 22px; border: 1px dashed var(--gold);
         border-radius: var(--radius); padding: 20px;
         background: rgba(212, 175, 55, 0.06);
       }
-      .buyback h3 { margin: 0 0 8px; color: var(--gold-2); }
+      .buyback h3 { margin: 0 0 8px; color: var(--orange); }
       .buyback p { margin: 0 0 14px; color: var(--muted); }
 
       /* ---------- catálogo: busca e filtros ---------- */
@@ -188,22 +229,22 @@ const updatedAt = new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sa
       }
       .catalog-tools input[type="search"],
       .catalog-tools select {
-        background: var(--navy-2); color: var(--text);
+        background: #fff; color: var(--text);
         border: 1px solid var(--border); border-radius: 10px;
         padding: 11px 14px; font-size: 1rem; outline: none;
       }
       .catalog-tools input[type="search"] { flex: 1 1 260px; }
       .catalog-tools input[type="search"]:focus,
-      .catalog-tools select:focus { border-color: var(--gold); }
+      .catalog-tools select:focus { border-color: var(--orange); }
       .catalog-tools label { font-size: 0.9rem; color: var(--muted); }
       .filters { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
       .filter-btn {
-        background: var(--navy-2); color: var(--text);
+        background: #fff; color: var(--text);
         border: 1px solid var(--border); border-radius: 999px;
         padding: 8px 14px; font-size: 0.9rem; cursor: pointer;
       }
-      .filter-btn:hover { border-color: var(--gold); }
-      .filter-btn.active { background: var(--cyan); color: #062a33; border-color: var(--cyan); font-weight: 700; }
+      .filter-btn:hover { border-color: var(--navy); }
+      .filter-btn.active { background: var(--navy); color: #fff; border-color: var(--navy); font-weight: 700; }
       .counter { color: var(--muted); font-size: 0.92rem; margin: 0 0 18px; }
       .empty { display: none; text-align: center; padding: 36px 0; }
       .empty.show { display: block; }
@@ -221,10 +262,10 @@ const updatedAt = new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sa
       .steps .n {
         display: inline-flex; align-items: center; justify-content: center;
         width: 34px; height: 34px; border-radius: 50%;
-        background: var(--gold); color: var(--navy);
+        background: var(--orange); color: #fff;
         font-weight: 800; margin-bottom: 10px;
       }
-      .steps h3 { margin: 0 0 6px; color: #fff; }
+      .steps h3 { margin: 0 0 6px; color: #0f172a; }
       .steps p { margin: 0; color: var(--muted); }
 
       /* ---------- rodapé ---------- */
@@ -237,8 +278,8 @@ const updatedAt = new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sa
         justify-content: space-between;
       }
       footer h2 { margin: 0 0 4px; color: var(--gold-2); letter-spacing: 0.08em; }
-      footer p { margin: 0 0 12px; color: var(--muted); max-width: 520px; }
-      footer .fineprint { font-size: 0.85rem; color: var(--muted); margin-top: 24px; }
+      footer p { margin: 0 0 12px; color: #aab3cc; max-width: 520px; }
+      footer .fineprint { font-size: 0.85rem; color: #aab3cc; margin-top: 24px; }
 
       /* ---------- lightbox ---------- */
       .lightbox {
@@ -309,6 +350,9 @@ const updatedAt = new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sa
                 procurava? É só chamar e fazer o seu pedido.
               </p>
               <div class="hero-actions">
+                <a class="btn btn-whats" href={waGeral} target="_blank" rel="noopener">
+                  Chamar no WhatsApp
+                </a>
                 <a class="btn btn-ghost" href="#catalogo">Ver o catálogo com preços</a>
               </div>
             </div>
@@ -324,9 +368,21 @@ const updatedAt = new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sa
         </div>
       </section>
 
+      <div class="trust-strip">
+        <div class="wrap">
+          <ul class="trust-list">
+            <li><span class="trust-check">✓</span>Retirada em Varginha, MG</li>
+            <li><span class="trust-check">✓</span>Pagamento no pix</li>
+            <li><span class="trust-check">✓</span>Cartão em até 12x (com acréscimo)</li>
+            <li><span class="trust-check">✓</span>Preços atualizados em {updatedAt}</li>
+          </ul>
+        </div>
+      </div>
+
       <section id="pc-gamer">
         <div class="wrap">
           <div class="pc-box">
+            <p class="pc-eyebrow">Monte seu PC</p>
             <h2>Seu PC gamer montado do seu jeito</h2>
             <p class="sub">
               Montamos ou fazemos upgrade do seu PC conforme o seu orçamento e os jogos que
@@ -351,6 +407,18 @@ const updatedAt = new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sa
                 Vender meu Ryzen 5
               </a>
             </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="destaques">
+        <div class="wrap">
+          <h2>Produtos em <em>destaque</em></h2>
+          <p class="sub">Os produtos em destaque do catálogo.</p>
+          <div class="grid">
+            {featured.map((p, i) => (
+              <ProductCard product={p} categoryName={CATS[p.category]} index={i} />
+            ))}
           </div>
         </div>
       </section>
@@ -444,6 +512,16 @@ const updatedAt = new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sa
         </p>
       </div>
     </footer>
+
+    <a
+      class="wa-float"
+      href={waGeral}
+      target="_blank"
+      rel="noopener"
+      aria-label="Falar com a loja no WhatsApp"
+    >
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.2-.6.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.2-.8l.4-.5c.1-.2.1-.3 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.5 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3z"/></svg>
+    </a>
 
     <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Fotos do produto">
       <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Fechar foto ampliada">×</button>
