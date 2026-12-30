@@ -1,5 +1,17 @@
 [
  {
+  "id": "1869198054203929",
+  "name": "SSD Sata 120gb Walram Novo e Lacrado em Varginha-MG",
+  "price": 169,
+  "category": "storage",
+  "condition": "Novo",
+  "image": "/fotos/1869198054203929.webp",
+  "images": [
+   "/fotos/1869198054203929.webp"
+  ],
+  "featured": false
+ },
+ {
   "id": "1706255697607845",
   "name": "SSD Sata 512gb Walram Novo e Lacrado",
   "price": 399,
@@ -8,8 +20,7 @@
   "image": "/fotos/1706255697607845.webp",
   "images": [
    "/fotos/1706255697607845.webp",
-   "/fotos/1706255697607845-2.webp",
-   "/fotos/1706255697607845-3.webp"
+   "/fotos/1706255697607845-2.webp"
   ],
   "featured": false
  },
@@ -133,19 +144,6 @@
    "/fotos/1150550094621569-4.webp"
   ],
   "featured": false
- },
- {
-  "id": "2254105195521902",
-  "name": "Controle DualSense PS5 Midnight Preto Novo e Lacrado",
-  "price": 379,
-  "category": "gamer",
-  "condition": "Novo",
-  "image": "/fotos/2254105195521902.webp",
-  "images": [
-   "/fotos/2254105195521902.webp",
-   "/fotos/2254105195521902-2.webp"
-  ],
-  "featured": true
  },
  {
   "id": "1029427653570636",

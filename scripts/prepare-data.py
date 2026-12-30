@@ -45,7 +45,10 @@ FORBIDDEN = re.compile(r"\s*(à|a)?\s*pronta[\s\-]?entrega\s*!*", re.IGNORECASE)
 
 def sanitize(title):
     t = title
-    t = FORBIDDEN.sub("", t)
+    # substitui por espaço (não por vazio): o FORBIDDEN consome o espaço
+    # depois de "entrega", e apagar tudo colaria as palavras vizinhas
+    # (ex.: "Lacrado à Pronta-Entrega em ..." virava "Lacradoem ...").
+    t = FORBIDDEN.sub(" ", t)
     # limpa sobras: " e" no fim, "!!!" duplicado, espaços duplos
     t = re.sub(r"\s+e\s*$", "", t)
     t = re.sub(r"\s+Produto\s*$", "", t)
