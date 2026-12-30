@@ -165,17 +165,9 @@ const updatedAt = new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sa
       .howto .wa-line { font-weight: 700; color: #fff; }
       .howto .wa-line a { color: var(--green); text-decoration: none; }
 
-      /* ---------- faixa de confiança ---------- */
-      .trust-strip {
-        background: #fff; border-bottom: 1px solid var(--border);
-        padding: 13px 0;
-      }
-      .trust-list {
-        display: flex; gap: 8px 26px; flex-wrap: wrap;
-        list-style: none; margin: 0; padding: 0;
-      }
-      .trust-list li { font-size: 0.92rem; font-weight: 600; color: #334155; }
-      .trust-check { color: #16a34a; font-weight: 800; margin-right: 6px; }
+      /* ---------- data de atualização no hero ---------- */
+      .hero-updated { margin: 0; font-size: 0.92rem; font-weight: 600; color: #c7d0e8; }
+      .hero-updated-check { color: #4ade80; font-weight: 800; margin-right: 6px; }
 
       /* ---------- botão flutuante de WhatsApp ---------- */
       .wa-float {
@@ -355,6 +347,7 @@ const updatedAt = new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sa
                 </a>
                 <a class="btn btn-ghost" href="#catalogo">Ver o catálogo com preços</a>
               </div>
+              <p class="hero-updated"><span class="hero-updated-check">✓</span>Preços atualizados em {updatedAt}</p>
             </div>
             <aside class="howto" aria-label="Comprar é simples">
               <h2>Comprar é simples</h2>
@@ -367,14 +360,6 @@ const updatedAt = new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sa
           </div>
         </div>
       </section>
-
-      <div class="trust-strip">
-        <div class="wrap">
-          <ul class="trust-list">
-            <li><span class="trust-check">✓</span>Preços atualizados em {updatedAt}</li>
-          </ul>
-        </div>
-      </div>
 
       <section id="pc-gamer">
         <div class="wrap">
