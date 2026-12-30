@@ -189,17 +189,21 @@ const updatedAt = new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sa
       }
       /* ---------- Compramos Ryzen 5 ---------- */
       .pc-box {
-        background: var(--card); border: 1px solid var(--border);
+        background: linear-gradient(135deg, #0a1128, #22306b);
+        border: 1px solid rgba(255, 255, 255, 0.1);
         border-radius: var(--radius); padding: 26px;
-        border-top: 4px solid var(--orange);
       }
       .buyback {
-        margin-top: 0; border: 1px dashed var(--gold);
-        border-radius: var(--radius); padding: 20px;
-        background: rgba(212, 175, 55, 0.06);
+        margin-top: 0; border: none;
+        border-radius: 0; padding: 0;
+        background: transparent;
       }
-      .buyback h3 { margin: 0 0 8px; color: var(--navy); }
-      .buyback p { margin: 0 0 14px; color: var(--muted); }
+      .buyback h3 { margin: 0 0 8px; color: #fff; }
+      .buyback p { margin: 0 0 14px; color: #c7d0e8; }
+      #compramos-ryzen .btn-ghost {
+        color: #fff; border-color: var(--gold);
+      }
+      #compramos-ryzen .btn-ghost:hover { background: rgba(212, 175, 55, 0.12); }
 
       /* ---------- catálogo: busca e filtros ---------- */
       .catalog-tools {
