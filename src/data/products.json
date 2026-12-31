@@ -25,6 +25,21 @@
   "featured": false
  },
  {
+  "id": "1034894995806471",
+  "name": "Suporte de Mesa Dr. Office Titan Z100, Articulado, Com Pistão, Para Monitores de Até 32 Pol",
+  "price": 119,
+  "category": "other",
+  "condition": "Novo",
+  "image": "/fotos/1034894995806471.webp",
+  "images": [
+   "/fotos/1034894995806471.webp",
+   "/fotos/1034894995806471-2.webp",
+   "/fotos/1034894995806471-3.webp",
+   "/fotos/1034894995806471-4.webp"
+  ],
+  "featured": false
+ },
+ {
   "id": "1505295108245758",
   "name": "Mini Extensão Reforçada de 10A/20A para Microondas, Secador e Outros Aparelhos de 20A",
   "price": 29,
@@ -163,7 +178,7 @@
  {
   "id": "1700120024803448",
   "name": "Notebook Samsung c/ Intel Core i3 6006u, 4gb de Memória RAM DDR4 e SSD de 120gb Novo Super Rápido!",
-  "price": 829,
+  "price": 799,
   "category": "gamer",
   "condition": "Usado — boas condições",
   "image": "/fotos/1700120024803448.webp",
