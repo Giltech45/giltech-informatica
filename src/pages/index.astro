@@ -17,10 +17,19 @@ const waRyzen5 =
     "Olá, Giltech! Vim pelo site e tenho um processador Ryzen 5 AM4 para vender. Pode avaliar?"
   );
 
-// Data da última conferência de preços: o site é reconstruído a cada
+// Data e hora da última atualização: o site é reconstruído a cada
 // sincronização com o Marketplace, então a data do build (horário de Varginha)
 // é a data da última atualização do catálogo.
-const updatedAt = new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sao_Paulo" });
+const updatedAt = new Date()
+  .toLocaleString("pt-BR", {
+    timeZone: "America/Sao_Paulo",
+    day: "2-digit",
+    month: "2-digit",
+    year: "numeric",
+    hour: "2-digit",
+    minute: "2-digit",
+  })
+  .replace(", ", " às ");
 ---
 
 <!doctype html>
@@ -337,7 +346,7 @@ const updatedAt = new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sa
                 </a>
                 <a class="btn btn-ghost" href="#catalogo">Ver o catálogo com preços</a>
               </div>
-              <p class="hero-updated"><span class="hero-updated-check">✓</span>Preços atualizados em {updatedAt}</p>
+              <p class="hero-updated"><span class="hero-updated-check">✓</span>Última atualização em {updatedAt}</p>
             </div>
             <aside class="howto" aria-label="Comprar é simples">
               <h2>Comprar é simples</h2>
@@ -465,8 +474,8 @@ const updatedAt = new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sa
           </a>
         </div>
         <p class="fineprint">
-          Preços e disponibilidade conferidos em {updatedAt} e podem mudar. Confirme no
-          WhatsApp antes de fechar o pedido.
+          Última atualização em {updatedAt}. Preço e estoque sujeito a alteração.
+          Confirme no WhatsApp a disponibilidade antes de fechar o pedido.
         </p>
       </div>
     </footer>
