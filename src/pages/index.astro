@@ -519,30 +519,48 @@ const updatedAt = new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sa
         return "R$ " + Number(v).toLocaleString("pt-BR");
       }
 
-      // Busca por palavras (29/12/2026): normaliza o texto (minúsculas e
-      // sem acento) e exige que CADA palavra digitada apareça em alguma
-      // parte do nome do produto ou da categoria, em qualquer ordem —
-      // "ssd 120gb" acha "SSD Sata 120gb ...", "placa mae" acha
-      // "Placa-mãe" e a ordem das palavras não importa. Antes
-      // a busca exigia a frase inteira como um trecho só do título.
+      // Busca por palavras: normaliza o texto (minúsculas e sem acento)
+      // e exige que CADA palavra digitada apareça no TÍTULO do produto,
+      // em qualquer ordem — "ssd 120gb" acha "SSD Sata 120gb ...",
+      // "placa mae" acha "Placa-mãe". O hífen vira espaço na normalização,
+      // para "placa-mãe" digitado achar "Placa mãe" e vice-versa.
+      // O nome da categoria NÃO entra mais na busca (30/12/2026): era
+      // ele que fazia "processador" trazer o speaker e as memórias,
+      // pois a categoria "cpu" se chama "Processadores e placas".
+      // Antes (29/12) a busca exigia a frase inteira como um trecho
+      // só do título.
       function normText(s) {
-        return String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+        return String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/-/g, " ");
       }
-      // Número solto e curto (ex.: "5") só vale como palavra inteira, para
-      // "ryzen 5" não trazer Ryzen 7 por causa do "5ghz" no título. O
-      // resto vale como parte da palavra: "120" acha "120gb", "ssd" acha
-      // "ssd" em qualquer lugar do nome.
+      // Cada palavra digitada tem que bater com o TÍTULO do produto
+      // (30/12/2026). Regras por palavra (título já normalizado):
+      // - número curto (1-2 dígitos, ex.: "5") só vale como palavra
+      //   inteira, para "ryzen 5" não trazer Ryzen 7 por causa do "5ghz";
+      // - número com 3+ dígitos (ex.: "120") vale no começo do token,
+      //   para "120" achar "120gb" e "120mm";
+      // - unidade curta de 1-2 letras (ex.: "gb") só vale grudada num
+      //   número ("120gb", "8gb") ou sozinha — "gb" dentro de "ARGB"
+      //   não conta, para "120 GB" não trazer ventoinha 120mm ARGB;
+      // - o resto vale como parte da palavra: "processador" acha
+      //   "processadores", "placa" acha "placa-mae", "ssd" acha "ssd".
       function wordMatches(hay, w) {
-        if (/^\d{1,2}$/.test(w)) {
-          return hay.split(/\s+/).some((t) => t.replace(/^[^a-z0-9]+|[^a-z0-9]+$/g, "") === w);
+        const tokens = hay.split(/\s+/);
+        for (const raw of tokens) {
+          const t = raw.replace(/^[^a-z0-9]+|[^a-z0-9]+$/g, "");
+          if (t === w) return true;
+          if (/^\d+$/.test(w)) {
+            if (w.length >= 3 && t.startsWith(w)) return true;
+          } else if (/^[a-z]{1,2}$/.test(w)) {
+            if (t.length > w.length && t.endsWith(w) && /\d/.test(t[t.length - w.length - 1])) return true;
+          } else if (t.includes(w)) {
+            return true;
+          }
         }
-        return hay.includes(w);
+        return false;
       }
-      // Texto buscável de cada cartão (nome + categoria), normalizado uma
-      // só vez na carga da página.
-      const cardText = cards.map((card) =>
-        normText(card.dataset.name + " " + (card.dataset.catname || ""))
-      );
+      // Texto buscável de cada cartão: SÓ o título do produto,
+      // normalizado uma só vez na carga da página.
+      const cardText = cards.map((card) => normText(card.dataset.name));
 
       function applyFilters() {
         const words = normText(searchInput.value).split(/\s+/).filter(Boolean);
